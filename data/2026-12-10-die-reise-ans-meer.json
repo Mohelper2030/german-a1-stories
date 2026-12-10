@@ -15,94 +15,235 @@
     "Nach drei Tagen fahren wir nach Hause. Die Reise war sehr schön. Ich bin müde, aber glücklich. Nächsten Sommer fahren wir wieder ans Meer."
   ],
   "vocab": [
-    ["die Reise", "الرحلة"],
-    ["das Meer", "البحر"],
-    ["die Fahrt", "المشوار بالمركبة"],
-    ["der Bus", "الأتوبيس"],
-    ["die Stadt", "المدينة"],
-    ["der Sommer", "الصيف"],
-    ["früh", "مبكرًا"],
-    ["das Frühstück", "الفطور"],
-    ["der Käse", "الجبن"],
-    ["die Milch", "الحليب"],
-    ["das Fenster", "الشباك"],
-    ["das Dorf", "القرية"],
-    ["schlafen", "ينام"],
-    ["das Wetter", "الطقس"],
-    ["sauber", "نظيف"],
-    ["der Strand", "الشاطئ"],
-    ["der Sand", "الرمل"],
-    ["schwimmen", "يسبح"],
-    ["das Wasser", "الماء"],
-    ["kalt", "بارد"],
-    ["kaufen", "يشتري"],
-    ["das Eis", "الآيس كريم"],
-    ["der Markt", "السوق"],
-    ["das Obst", "الفاكهة"],
-    ["die Muschel", "المحارة"],
-    ["müde", "متعب"],
-    ["glücklich", "سعيد"]
+    [
+      "die Reise",
+      "الرحلة"
+    ],
+    [
+      "das Meer",
+      "البحر"
+    ],
+    [
+      "die Fahrt",
+      "المشوار بالمركبة"
+    ],
+    [
+      "der Bus",
+      "الأتوبيس"
+    ],
+    [
+      "die Stadt",
+      "المدينة"
+    ],
+    [
+      "der Sommer",
+      "الصيف"
+    ],
+    [
+      "früh",
+      "مبكرًا"
+    ],
+    [
+      "das Frühstück",
+      "الفطور"
+    ],
+    [
+      "der Käse",
+      "الجبن"
+    ],
+    [
+      "die Milch",
+      "الحليب"
+    ],
+    [
+      "das Fenster",
+      "الشباك"
+    ],
+    [
+      "das Dorf",
+      "القرية"
+    ],
+    [
+      "schlafen",
+      "ينام"
+    ],
+    [
+      "das Wetter",
+      "الطقس"
+    ],
+    [
+      "sauber",
+      "نظيف"
+    ],
+    [
+      "der Strand",
+      "الشاطئ"
+    ],
+    [
+      "der Sand",
+      "الرمل"
+    ],
+    [
+      "schwimmen",
+      "يسبح"
+    ],
+    [
+      "das Wasser",
+      "الماء"
+    ],
+    [
+      "kalt",
+      "بارد"
+    ],
+    [
+      "kaufen",
+      "يشتري"
+    ],
+    [
+      "das Eis",
+      "الآيس كريم"
+    ],
+    [
+      "der Markt",
+      "السوق"
+    ],
+    [
+      "das Obst",
+      "الفاكهة"
+    ],
+    [
+      "die Muschel",
+      "المحارة"
+    ],
+    [
+      "müde",
+      "متعب"
+    ],
+    [
+      "glücklich",
+      "سعيد"
+    ]
   ],
   "questions": [
     {
       "q": "Wo wohnt die Familie?",
       "ar": "أين تسكن العائلة؟",
-      "options": ["In Kairo", "In Zagazig", "In Hamburg", "In Alexandria"],
-      "correct": 1
+      "options": [
+        "In Kairo",
+        "In Zagazig",
+        "In Hamburg",
+        "In Alexandria"
+      ],
+      "correct": 1,
+      "meaning_ar": "في الزقازيق"
     },
     {
       "q": "Wie fahren sie ans Meer?",
       "ar": "كيف يسافرون إلى البحر؟",
-      "options": ["Mit dem Zug", "Mit dem Auto", "Mit dem Bus", "Mit dem Flugzeug"],
-      "correct": 2
+      "options": [
+        "Mit dem Zug",
+        "Mit dem Auto",
+        "Mit dem Bus",
+        "Mit dem Flugzeug"
+      ],
+      "correct": 2,
+      "meaning_ar": "بالحافلة"
     },
     {
       "q": "Wie lange dauert die Fahrt?",
       "ar": "كم تستغرق الرحلة؟",
-      "options": ["Zwei Stunden", "Vier Stunden", "Sechs Stunden", "Zehn Stunden"],
-      "correct": 2
+      "options": [
+        "Zwei Stunden",
+        "Vier Stunden",
+        "Sechs Stunden",
+        "Zehn Stunden"
+      ],
+      "correct": 2,
+      "meaning_ar": "ست ساعات"
     },
     {
       "q": "Was trinken sie zum Frühstück?",
       "ar": "ماذا يشربون في الفطور؟",
-      "options": ["Kaffee", "Tee mit Milch", "Wasser", "Saft"],
-      "correct": 1
+      "options": [
+        "Kaffee",
+        "Tee mit Milch",
+        "Wasser",
+        "Saft"
+      ],
+      "correct": 1,
+      "meaning_ar": "شاي بالحليب"
     },
     {
       "q": "Wo sitzt die Person im Bus?",
       "ar": "أين يجلس الراوي في الأتوبيس؟",
-      "options": ["Am Fenster", "Hinten", "Neben dem Vater", "Vorne beim Fahrer"],
-      "correct": 0
+      "options": [
+        "Am Fenster",
+        "Hinten",
+        "Neben dem Vater",
+        "Vorne beim Fahrer"
+      ],
+      "correct": 0,
+      "meaning_ar": "بجوار النافذة"
     },
     {
       "q": "Wie ist das Wetter am Meer?",
       "ar": "كيف الطقس عند البحر؟",
-      "options": ["Kalt und windig", "Warm", "Es regnet", "Es schneit"],
-      "correct": 1
+      "options": [
+        "Kalt und windig",
+        "Warm",
+        "Es regnet",
+        "Es schneit"
+      ],
+      "correct": 1,
+      "meaning_ar": "الطقس دافئ"
     },
     {
       "q": "Was macht die Mutter am Strand?",
       "ar": "ماذا تفعل الأم على الشاطئ؟",
-      "options": ["Sie schwimmt", "Sie liest ein Buch", "Sie macht Fotos", "Sie kauft Eis"],
-      "correct": 2
+      "options": [
+        "Sie schwimmt",
+        "Sie liest ein Buch",
+        "Sie macht Fotos",
+        "Sie kauft Eis"
+      ],
+      "correct": 2,
+      "meaning_ar": "تلتقط صورًا"
     },
     {
       "q": "Was kostet ein Eis?",
       "ar": "كم سعر الآيس كريم؟",
-      "options": ["Fünf Pfund", "Zehn Pfund", "Zwanzig Pfund", "Nichts"],
-      "correct": 1
+      "options": [
+        "Fünf Pfund",
+        "Zehn Pfund",
+        "Zwanzig Pfund",
+        "Nichts"
+      ],
+      "correct": 1,
+      "meaning_ar": "عشرة جنيهات"
     },
     {
       "q": "Was kauft die Person für die Oma?",
       "ar": "ماذا يشتري الراوي لجدته؟",
-      "options": ["Fisch", "Obst", "Brot", "Zwei Muscheln"],
-      "correct": 3
+      "options": [
+        "Fisch",
+        "Obst",
+        "Brot",
+        "Zwei Muscheln"
+      ],
+      "correct": 3,
+      "meaning_ar": "صدفتين"
     },
     {
       "q": "Wie viele Tage bleiben sie am Meer?",
       "ar": "كم يومًا يبقون عند البحر؟",
-      "options": ["Einen Tag", "Zwei Tage", "Drei Tage", "Eine Woche"],
-      "correct": 2
+      "options": [
+        "Einen Tag",
+        "Zwei Tage",
+        "Drei Tage",
+        "Eine Woche"
+      ],
+      "correct": 2,
+      "meaning_ar": "ثلاثة أيام"
     }
   ]
 }
