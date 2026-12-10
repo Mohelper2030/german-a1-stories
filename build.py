@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the static site: index.html + one page per story from data/*.json."""
 import json, os, glob, html, urllib.parse
+from make_audio import clip_name, generate
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(BASE, "data")
@@ -22,8 +23,10 @@ def load():
 def story_page(s):
     paras = "\n".join("      <p>%s</p>" % e(p) for p in s["paragraphs"])
     vocab = "\n".join(
-        '      <details class="word"><summary lang="de" dir="ltr">%s</summary>'
-        '<span class="ar">%s</span></details>' % (e(w), e(m))
+        '      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/%s">'
+        '<bdi lang="de">%s</bdi> <span aria-hidden="true">🔊</span></summary>'
+        '<div class="ar">%s <button type="button" class="replay" onclick="hearWord(this.closest(\'details\').querySelector(\'summary\'))">اسمع تاني</button></div></details>'
+        % (clip_name(w), e(w), e(m))
         for w, m in s.get("vocab", [])
     )
     qs = []
@@ -60,11 +63,14 @@ def story_page(s):
 %(paras)s
   </div>
 
+  <a class="back words-link" href="#words">اسمع كلمات القصة ومعانيها 🔊</a>
   <h3 class="section-title">أسئلة القصة</h3>
   <p>اختار الإجابة. لو غلطت، هتشوف معنى السؤال والإجابة الصح.</p>
 %(qblock)s
-  <h3 class="section-title">راجع الكلمات</h3>
-  <p>اضغط على أي كلمة عشان تشوف معناها.</p>
+  <h3 class="section-title" id="words">راجع الكلمات</h3>
+  <p>اضغط على الكلمة عشان تسمع نطقها بالألماني وتشوف معناها بالعربي.</p>
+  <audio id="word-audio" preload="none"></audio>
+  <p id="audio-status" role="status" hidden></p>
   <div class="vocab">
 %(vocab)s
   </div>
@@ -74,6 +80,18 @@ def story_page(s):
   <footer>قصص قصيرة بمستوى A1 | كل يوم قصة جديدة</footer>
 </div>
 <script>
+function hearWord(control){
+  const player = document.getElementById('word-audio');
+  const status = document.getElementById('audio-status');
+  status.hidden = true;
+  player.pause();
+  player.src = control.dataset.audio;
+  player.play().catch(error => {
+    if (error.name === 'AbortError') return;
+    status.hidden = false;
+    status.textContent = 'الصوت ما اشتغلش. جرّب تضغط على الكلمة تاني.';
+  });
+}
 function pick(btn){
   var box = btn.closest('.q');
   if(box.dataset.done) return;
@@ -137,6 +155,13 @@ def index_page(stories):
 
 def main():
     stories = load()
+    terms = []
+    for story in stories:
+        for term, _ in story.get("vocab", []):
+            if term[:1].isupper():
+                raise ValueError(f"Vocabulary noun needs der, die, or das: {term!r}")
+            terms.append(term)
+    generate(terms)
     os.makedirs(OUT, exist_ok=True)
     total = len(stories)
     for i, s in enumerate(stories):

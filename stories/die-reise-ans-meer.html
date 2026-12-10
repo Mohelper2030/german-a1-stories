@@ -23,6 +23,7 @@
       <p>Nach drei Tagen fahren wir nach Hause. Die Reise war sehr schön. Ich bin müde, aber glücklich. Nächsten Sommer fahren wir wieder ans Meer.</p>
   </div>
 
+  <a class="back words-link" href="#words">اسمع كلمات القصة ومعانيها 🔊</a>
   <h3 class="section-title">أسئلة القصة</h3>
   <p>اختار الإجابة. لو غلطت، هتشوف معنى السؤال والإجابة الصح.</p>
     <div class="q" id="q1" data-c="1" data-prompt="أين تسكن العائلة؟" data-meaning="في الزقازيق">
@@ -105,36 +106,38 @@
         <button type="button" class="opt" lang="de" onclick="pick(this)">Eine Woche</button>
       <div class="fb" role="status"></div>
     </div>
-  <h3 class="section-title">راجع الكلمات</h3>
-  <p>اضغط على أي كلمة عشان تشوف معناها.</p>
+  <h3 class="section-title" id="words">راجع الكلمات</h3>
+  <p>اضغط على الكلمة عشان تسمع نطقها بالألماني وتشوف معناها بالعربي.</p>
+  <audio id="word-audio" preload="none"></audio>
+  <p id="audio-status" role="status" hidden></p>
   <div class="vocab">
-      <details class="word"><summary lang="de" dir="ltr">die Reise</summary><span class="ar">الرحلة</span></details>
-      <details class="word"><summary lang="de" dir="ltr">das Meer</summary><span class="ar">البحر</span></details>
-      <details class="word"><summary lang="de" dir="ltr">die Fahrt</summary><span class="ar">المشوار بالمركبة</span></details>
-      <details class="word"><summary lang="de" dir="ltr">der Bus</summary><span class="ar">الأتوبيس</span></details>
-      <details class="word"><summary lang="de" dir="ltr">die Stadt</summary><span class="ar">المدينة</span></details>
-      <details class="word"><summary lang="de" dir="ltr">der Sommer</summary><span class="ar">الصيف</span></details>
-      <details class="word"><summary lang="de" dir="ltr">früh</summary><span class="ar">مبكرًا</span></details>
-      <details class="word"><summary lang="de" dir="ltr">das Frühstück</summary><span class="ar">الفطور</span></details>
-      <details class="word"><summary lang="de" dir="ltr">der Käse</summary><span class="ar">الجبن</span></details>
-      <details class="word"><summary lang="de" dir="ltr">die Milch</summary><span class="ar">الحليب</span></details>
-      <details class="word"><summary lang="de" dir="ltr">das Fenster</summary><span class="ar">الشباك</span></details>
-      <details class="word"><summary lang="de" dir="ltr">das Dorf</summary><span class="ar">القرية</span></details>
-      <details class="word"><summary lang="de" dir="ltr">schlafen</summary><span class="ar">ينام</span></details>
-      <details class="word"><summary lang="de" dir="ltr">das Wetter</summary><span class="ar">الطقس</span></details>
-      <details class="word"><summary lang="de" dir="ltr">sauber</summary><span class="ar">نظيف</span></details>
-      <details class="word"><summary lang="de" dir="ltr">der Strand</summary><span class="ar">الشاطئ</span></details>
-      <details class="word"><summary lang="de" dir="ltr">der Sand</summary><span class="ar">الرمل</span></details>
-      <details class="word"><summary lang="de" dir="ltr">schwimmen</summary><span class="ar">يسبح</span></details>
-      <details class="word"><summary lang="de" dir="ltr">das Wasser</summary><span class="ar">الماء</span></details>
-      <details class="word"><summary lang="de" dir="ltr">kalt</summary><span class="ar">بارد</span></details>
-      <details class="word"><summary lang="de" dir="ltr">kaufen</summary><span class="ar">يشتري</span></details>
-      <details class="word"><summary lang="de" dir="ltr">das Eis</summary><span class="ar">الآيس كريم</span></details>
-      <details class="word"><summary lang="de" dir="ltr">der Markt</summary><span class="ar">السوق</span></details>
-      <details class="word"><summary lang="de" dir="ltr">das Obst</summary><span class="ar">الفاكهة</span></details>
-      <details class="word"><summary lang="de" dir="ltr">die Muschel</summary><span class="ar">المحارة</span></details>
-      <details class="word"><summary lang="de" dir="ltr">müde</summary><span class="ar">متعب</span></details>
-      <details class="word"><summary lang="de" dir="ltr">glücklich</summary><span class="ar">سعيد</span></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/568d4bf3990811e0df9db0c5.mp3"><bdi lang="de">die Reise</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الرحلة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/6b4c96986a0b643867be2c11.mp3"><bdi lang="de">das Meer</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">البحر <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/a45e7e36ca1b7650304ea177.mp3"><bdi lang="de">die Fahrt</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">المشوار بالمركبة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/56ecddeff36fd950b630e63e.mp3"><bdi lang="de">der Bus</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الأتوبيس <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/8ae98e1b050ecc626f6de6af.mp3"><bdi lang="de">die Stadt</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">المدينة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/f008aee7cf5a06ebe59499d1.mp3"><bdi lang="de">der Sommer</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الصيف <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/9cc278f161fa4fa287b876db.mp3"><bdi lang="de">früh</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">مبكرًا <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/796ddb2d43a6428183756097.mp3"><bdi lang="de">das Frühstück</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الفطور <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/98bb28995ca2733813273c31.mp3"><bdi lang="de">der Käse</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الجبن <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/642bfc60d62752e4140f89b4.mp3"><bdi lang="de">die Milch</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الحليب <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/3dd195025f43a273800ba04a.mp3"><bdi lang="de">das Fenster</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الشباك <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/94628165b37dd0ef1eca3d7e.mp3"><bdi lang="de">das Dorf</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">القرية <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/ae86f6645fac09d62435b962.mp3"><bdi lang="de">schlafen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">ينام <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/64c1b87c68ddd3fe1cf6c81f.mp3"><bdi lang="de">das Wetter</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الطقس <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/b7d9a1f1000aa66059585ce2.mp3"><bdi lang="de">sauber</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">نظيف <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/a3ab432e5537923838516928.mp3"><bdi lang="de">der Strand</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الشاطئ <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/122a5a082158d864ec2373e2.mp3"><bdi lang="de">der Sand</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الرمل <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/da4a7d68b6b7528d6d079157.mp3"><bdi lang="de">schwimmen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يسبح <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/9c084b90beabd92da81c4d8c.mp3"><bdi lang="de">das Wasser</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الماء <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/96a351a8389571378db01f75.mp3"><bdi lang="de">kalt</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">بارد <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/832611270e0351d8c8d9b887.mp3"><bdi lang="de">kaufen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يشتري <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/989681dda307bf17389dcc9f.mp3"><bdi lang="de">das Eis</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الآيس كريم <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/1917870e21b3ffbbd9f9b5c4.mp3"><bdi lang="de">der Markt</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">السوق <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/409730de0a9e8d1c1bed3047.mp3"><bdi lang="de">das Obst</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الفاكهة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/9fe8a8ed1fd97b6620cc99ec.mp3"><bdi lang="de">die Muschel</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">المحارة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/ac61d90a0c446f051aacde66.mp3"><bdi lang="de">müde</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">متعب <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/0a39d7a421d1c29f6f5fd8ae.mp3"><bdi lang="de">glücklich</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">سعيد <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
   </div>
 
 <a class="pdf-link" href="../pdfs/%D9%82%D8%B5%D8%A9%20%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A9.pdf" download>تحميل القصة PDF</a>
@@ -142,6 +145,18 @@
   <footer>قصص قصيرة بمستوى A1 | كل يوم قصة جديدة</footer>
 </div>
 <script>
+function hearWord(control){
+  const player = document.getElementById('word-audio');
+  const status = document.getElementById('audio-status');
+  status.hidden = true;
+  player.pause();
+  player.src = control.dataset.audio;
+  player.play().catch(error => {
+    if (error.name === 'AbortError') return;
+    status.hidden = false;
+    status.textContent = 'الصوت ما اشتغلش. جرّب تضغط على الكلمة تاني.';
+  });
+}
 function pick(btn){
   var box = btn.closest('.q');
   if(box.dataset.done) return;
