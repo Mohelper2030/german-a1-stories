@@ -1,0 +1,25 @@
+{
+  "slug": "der-rote-regenschirm",
+  "title_de": "Der rote Regenschirm",
+  "title_ar": "قصة المظلة الحمراء",
+  "date": "2026-12-11",
+  "level": "A1",
+  "pdf": "pdfs/قصة المظلة الحمراء.pdf",
+  "paragraphs": [
+    "Es ist Freitag. Um neun Uhr geht Lina zum Markt. Es regnet. Lina hat einen roten Regenschirm. Am Markt kauft sie Brot und drei Äpfel.",
+    "Dann geht Lina in ein Café. Sie stellt den Regenschirm neben die Tür. Sie trinkt einen Tee und liest ein Buch. Um zehn Uhr geht sie nach Hause. Der Regenschirm ist noch im Café.",
+    "Zu Hause sucht Lina den Regenschirm. Er ist nicht in ihrer Tasche. Lina ruft im Café an. Sie fragt: „Ist mein roter Regenschirm bei Ihnen?“ Ein Mann sagt: „Ja, er steht neben der Tür.“",
+    "Lina geht wieder ins Café. Der Mann gibt ihr den Regenschirm. „Vielen Dank!“, sagt Lina. Sie geht nach Hause. Jetzt regnet es nicht mehr."
+  ],
+  "vocab": [
+    ["der Regenschirm", "المظلة"], ["der Markt", "السوق"], ["das Brot", "الخبز"], ["der Apfel", "التفاحة"], ["das Café", "المقهى"], ["die Tür", "الباب"], ["der Tee", "الشاي"], ["das Buch", "الكتاب"], ["die Tasche", "الحقيبة"], ["der Mann", "الرجل"], ["rot", "أحمر"], ["es regnet", "إنها تمطر"], ["stellen", "يضع شيئًا قائمًا"], ["suchen", "يبحث عن"], ["anrufen", "يتّصل هاتفيًا"], ["neben", "بجوار"], ["noch", "ما زال"], ["wieder", "مجدّدًا"]
+  ],
+  "questions": [
+    {"q":"Wann geht Lina zum Markt?","ar":"متى تذهب لينا إلى السوق؟","options":["Um acht Uhr.","Um neun Uhr.","Um zehn Uhr."],"correct":1,"meaning_ar":"في الساعة التاسعة."},
+    {"q":"Was kauft Lina am Markt?","ar":"ماذا تشتري لينا في السوق؟","options":["Brot und Äpfel.","Käse und Eier.","Milch und Brot."],"correct":0,"meaning_ar":"خبزًا وتفاحًا."},
+    {"q":"Was trinkt Lina im Café?","ar":"ماذا تشرب لينا في المقهى؟","options":["Kaffee.","Wasser.","Tee."],"correct":2,"meaning_ar":"تشرب الشاي."},
+    {"q":"Wo steht der Regenschirm?","ar":"أين توجد المظلة؟","options":["Neben der Tür.","Auf dem Tisch.","Unter dem Tisch."],"correct":0,"meaning_ar":"بجوار الباب."},
+    {"q":"Welche Farbe hat der Regenschirm?","ar":"ما لون المظلة؟","options":["Blau.","Rot.","Weiß."],"correct":1,"meaning_ar":"أحمر."},
+    {"q":"Regnet es am Ende noch?","ar":"هل ما زالت تمطر في نهاية القصة؟","options":["Ja, es regnet noch.","Nein, es regnet nicht mehr."],"correct":1,"meaning_ar":"لا، توقف المطر."}
+  ]
+}
