@@ -2,6 +2,7 @@
 """Build the static site: index.html + one page per story from data/*.json."""
 import json, os, glob, html, urllib.parse
 from make_audio import clip_name, generate
+from exam_build import home, build_exams
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(BASE, "data")
@@ -54,7 +55,7 @@ def story_page(s):
 </head>
 <body>
 <div class="wrap">
-  <a class="back" href="../index.html">← كل القصص</a>
+  <a class="back" href="../archive.html">← كل القصص</a>
   <h1 class="title-de">%(tde)s</h1>
   <h2 class="title-ar">%(tar)s</h2>
   <div class="dateline">المستوى %(level)s · %(date)s · القصة %(num)s</div>
@@ -140,8 +141,9 @@ def index_page(stories):
 </head>
 <body>
 <div class="wrap">
+  <a class="back" href="./">← الرئيسية</a>
   <header class="site">
-    <h1>قصصي الألمانية</h1>
+    <h1>القصص</h1>
     <p>قصة قصيرة كل يوم بمستوى A1، وبعدها كلمات وأسئلة تراجع بها نفسك.</p>
   </header>
   <div class="list">
@@ -169,8 +171,11 @@ def main():
     for s in stories:
         with open(os.path.join(OUT, s["slug"] + ".html"), "w", encoding="utf-8") as f:
             f.write(story_page(s))
-    with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
+    with open(os.path.join(BASE, "archive.html"), "w", encoding="utf-8") as f:
         f.write(index_page(stories))
+    with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
+        f.write(home(total))
+    build_exams()
     print("built %d stories" % total)
 
 if __name__ == "__main__":

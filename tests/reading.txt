@@ -1,0 +1,28 @@
+# Test 3: A1 in kurzen Texten
+@ Am Montag: Der Deutschkurs fällt heute aus. Der nächste Kurs ist am Mittwoch um 18 Uhr in Raum 12. Bitte bringen Sie das Arbeitsbuch mit.
+Findet der Kurs am Montag statt?|Nein.|Ja, um 18 Uhr.|Ja, in Raum 12.
+Wann ist der nächste Kurs?|Am Mittwoch um 18 Uhr.|Am Montag um 18 Uhr.|Am Mittwoch um 12 Uhr.
+Was sollen die Teilnehmer mitbringen?|Das Arbeitsbuch.|Einen Ausweis.|Eine Fahrkarte.
+@ Hallo Nora, ich bin schon am Bahnhof. Mein Zug fährt erst um 15:20 Uhr. Ich bin um 16 Uhr bei dir. Bitte warte nicht am Bahnhof auf mich. Bis später! Samir
+Wo ist Samir jetzt?|Am Bahnhof.|Bei Nora.|Im Café.
+Wann ist Samir bei Nora?|Um 16 Uhr.|Um 15:20 Uhr.|Um 15 Uhr.
+Was soll Nora nicht machen?|Am Bahnhof auf Samir warten.|Zu Hause bleiben.|Samir anrufen.
+@ Heute gibt es im Café Suppe für vier Euro und Kuchen für drei Euro. Kaffee kostet zwei Euro. Wir schließen heute um 17 Uhr.
+Was kosten Suppe und Kaffee zusammen?|Sechs Euro.|Fünf Euro.|Sieben Euro.
+Was kostet der Kuchen?|Drei Euro.|Zwei Euro.|Vier Euro.
+Kann man heute um 18 Uhr ins Café gehen?|Nein, das Café ist dann geschlossen.|Ja, das Café öffnet um 18 Uhr.|Ja, das Café schließt um 19 Uhr.
+@ Guten Tag Frau Klein, ich kann am Dienstag nicht zum Termin kommen. Kann ich am Donnerstag um zehn Uhr kommen? Vielen Dank! Lina Meyer
+Warum schreibt Lina?|Sie möchte einen Termin an einem anderen Tag.|Sie möchte eine Fahrkarte kaufen.|Sie möchte einen Deutschkurs besuchen.
+An welchem Tag möchte Lina kommen?|Am Donnerstag.|Am Dienstag.|Am Freitag.
+Welche Anrede passt auch zu dieser Nachricht?|Sehr geehrte Frau Klein,|Sehr geehrter Herr Klein,|Gute Nacht, Frau Klein!
+@ Gestern war das Wetter schön. Karim ist mit seiner Schwester in den Park gegangen. Sie haben ein Eis gegessen. Am Abend hat Karim zu Hause gekocht.
+Wie war das Wetter gestern?|Schön.|Kalt und nass.|Windig.
+Mit wem ist Karim in den Park gegangen?|Mit seiner Schwester.|Mit seinem Bruder.|Mit seiner Mutter.
+Was hat Karim am Abend gemacht?|Er hat gekocht.|Er hat ein Eis gegessen.|Er ist in den Park gegangen.
+@ Zimmer frei: Das Zimmer hat ein Bett, einen Tisch und ein Fenster. Die Küche und das Bad benutzen Sie mit zwei anderen Personen. Die Miete kostet 350 Euro im Monat.
+Was steht im Zimmer?|Ein Tisch.|Ein Sofa.|Ein Kühlschrank.
+Was benutzen alle zusammen?|Die Küche und das Bad.|Das Bett und den Tisch.|Das Zimmer und das Fenster.
+Wie viel kostet das Zimmer im Monat?|350 Euro.|250 Euro.|530 Euro.
+@ Die Apotheke ist heute bis 13 Uhr geöffnet. Am Nachmittag ist sie zu. Die nächste Apotheke ist in der Gartenstraße, gegenüber vom Supermarkt.
+Bis wann ist die erste Apotheke geöffnet?|Bis 13 Uhr.|Bis 15 Uhr.|Bis 18 Uhr.
+Wo ist die nächste Apotheke?|Gegenüber vom Supermarkt.|Neben dem Bahnhof.|Hinter dem Park.

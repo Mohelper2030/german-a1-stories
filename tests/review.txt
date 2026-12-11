@@ -1,0 +1,112 @@
+# Lesen: Reise
+Wohin fährt die Familie im Sommer?|Ans Meer.|Nach Hamburg.|In die Berge.
+Wie lange dauert die Busfahrt?|Sechs Stunden.|Zwei Stunden.|Drei Stunden.
+Was trinkt die Familie zum Frühstück?|Tee mit Milch.|Kaffee mit Milch.|Wasser.
+Wer schläft im Bus?|Der Bruder.|Die Schwester.|Der Vater.
+Was macht der Vater im Bus?|Er liest ein Buch.|Er hört Musik.|Er schläft.
+Wo ist das Hotelzimmer?|Im zweiten Stock.|Im ersten Stock.|Im dritten Stock.
+# Lesen: Regenschirm
+An welchem Tag geht Lina zum Markt?|Am Freitag.|Am Samstag.|Am Sonntag.
+Wie viele Äpfel kauft Lina?|Drei.|Vier.|Fünf.
+Welche Farbe hat ihr Regenschirm?|Rot.|Blau.|Gelb.
+Was macht Lina im Café?|Sie trinkt einen Tee und liest.|Sie trinkt einen Kaffee und schreibt.|Sie isst und hört Musik.
+Um wie viel Uhr geht Lina zum ersten Mal nach Hause?|Um zehn Uhr.|Um neun Uhr.|Um acht Uhr.
+Was sucht Lina zu Hause?|Ihren Regenschirm.|Ihr Buch.|Ihre Tasche.
+# Wortschatz im Kontext
+Welche Wörter passen zusammen?|fotografieren / Fotos machen|lesen / Musik hören|schlafen / einkaufen
+Du willst ein Buch lesen. Wohin kannst du gehen?|In die Bibliothek.|Zur Apotheke.|Zur Bushaltestelle.
+Was ist ein Getränk?|Tee.|Käse.|Brot.
+Was ist Obst?|Ein Apfel.|Ein Ei.|Ein Brot.
+Wo wartet man auf den Bus?|An der Bushaltestelle.|Am Strand.|In der Küche.
+„Lina geht wieder ins Café.“ Was bedeutet „wieder“?|Noch einmal.|Sehr schnell.|Zum ersten Mal.
+„Jetzt regnet es nicht mehr.“ Was stimmt?|Der Regen ist vorbei.|Es regnet ein bisschen.|Es regnet viel.
+Was ist das Gegenteil von „warm“?|Kalt.|Sauber.|Weiß.
+Was bedeutet „zahlen“ im Café?|Geld geben.|Essen bestellen.|Einen Platz suchen.
+„Ich bin müde.“ Was passt dazu?|Ich möchte schlafen.|Ich möchte schwimmen.|Ich möchte bezahlen.
+# Artikel und Plural
+___ Tür ist offen.|Die|Der|Das
+___ Regenschirm ist rot.|Der|Die|Das
+___ Meer ist blau.|Das|Der|Die
+___ Brot ist frisch.|Das|Die|Der
+___ Bus kommt.|Der|Das|Die
+Ein Apfel, drei ___.|Äpfel|Apfels|Apfeln
+Ein Buch, zwei ___.|Bücher|Buchs|Büchen
+Ein Fenster, zwei ___.|Fenster|Fenstern|Fensters
+Eine Stadt, zwei ___.|Städte|Stadten|Stadts
+Ein Kind, zwei ___.|Kinder|Kinds|Kindern
+# Verben im Präsens
+Ich ___ in Ägypten.|wohne|wohnst|wohnt
+Woher ___ du?|kommst|komme|kommen
+Er ___ ein Buch.|liest|lesen|lese
+Lina ___ einen Regenschirm.|hat|hast|haben
+Wir ___ um acht Uhr auf.|stehen|steht|stehe
+Was ___ ihr zum Frühstück?|esst|isst|essen
+Sie (Plural) ___ mit dem Bus.|fahren|fährt|fahrt
+Du ___ gut Deutsch.|sprichst|spreche|sprecht
+Ich ___ im Café an.|rufe|ruft|rufen
+Der Bus ___ um zehn Uhr ab.|fährt|fahre|fahrt
+# Satzbau und Fragen
+Welcher Satz stimmt?|Heute kauft Lina Brot.|Heute Lina kauft Brot.|Heute Brot Lina kauft.
+Welche Frage stimmt?|Wo wohnst du?|Wo du wohnst?|Wohnst du woher?
+Welche Ja-Nein-Frage stimmt?|Trinkt sie Tee?|Sie Tee trinkt?|Trinkt Tee sie?
+Welcher Satz stimmt?|Lina kann gut schwimmen.|Lina kann schwimmt gut.|Lina gut schwimmen kann.
+Welcher Satz stimmt?|Am Meer macht sie Fotos.|Am Meer sie macht Fotos.|Am Meer macht Fotos sie.
+Welches Wort passt? „___ kostet das Eis?“|Wie viel|Wie oft|Wie lange
+Welches Wort passt? „___ dauert die Fahrt?“|Wie lange|Wie spät|Wie viele
+Welcher Satz stimmt?|Ich bleibe zu Hause, weil ich krank bin.|Ich bleibe zu Hause, weil ich bin krank.|Ich bleibe zu Hause, weil krank ich bin.
+Welcher Satz stimmt?|Mein Vater liest, aber meine Mutter schläft.|Mein Vater liest, aber schläft meine Mutter.|Mein Vater liest, aber meine Mutter schlafen.
+Welche Frage passt zur Antwort? „Am Bahnhof.“|Wo wartet er?|Wann wartet er?|Wie lange wartet er?
+# Akkusativ, Dativ und Präpositionen
+Ich kaufe ___ Apfel.|einen|einem|ein
+Wir lesen ___ Buch.|ein|einen|einem
+Lina sucht ___ Tasche.|ihre|ihrer|ihrem
+Ich trinke Tee mit ___ Milch.|der|die|das
+Sie fährt mit ___ Bus.|dem|den|der
+Das Geschenk ist für ___ Bruder.|meinen|meinem|meiner
+Der Mann gibt ___ den Schirm. (Lina)|ihr|sie|ihn
+Der Schirm steht neben ___ Tür.|der|die|den
+Lina stellt den Schirm neben ___ Tür.|die|der|dem
+Ich gehe ___ Markt. (zu + dem)|zum|zur|zu der
+# Uhrzeit, Datum, Zahlen
+Wie schreibt man 16?|sechzehn|sechszehn|sechzig
+Wie schreibt man 17?|siebzehn|siebenzehn|siebzig
+Welche Zahl ist „einundzwanzig“?|21|12|20
+„Es ist halb zehn.“ Wie spät ist es?|09:30|10:30|09:15
+„Es ist Viertel nach acht.“ Wie spät ist es?|08:15|07:45|08:45
+„Es ist Viertel vor acht.“ Wie spät ist es?|07:45|08:15|08:45
+Welcher Tag kommt nach Freitag?|Samstag.|Donnerstag.|Montag.
+Welcher Monat kommt nach April?|Mai.|März.|Juni.
+Welches Datum ist „der dritte Mai“?|03.05.|05.03.|13.05.
+Welcher Satz passt zu „09:00“?|Der Bus kommt um neun Uhr.|Der Bus kommt am neun Uhr.|Der Bus kommt im neun Uhr.
+# Alltag, Formulare und Nachrichten
+„Lina Meyer“: Was ist der Vorname?|Lina.|Meyer.|Meyer Lina.
+„Omar Ali“: Was ist der Nachname?|Ali.|Omar.|Herr.
+Was trägst du bei „Geburtsdatum“ ein?|Den Tag, an dem du geboren bist.|Deine Straße.|Deine Handynummer.
+Was passt in das Feld „Postleitzahl“?|20095.|Hamburg.|Hauptstraße.
+Wie beginnt eine formelle E-Mail an Frau Becker?|Sehr geehrte Frau Becker,|Sehr geehrter Frau Becker,|Gute Nacht, Frau Becker!
+Wie endet eine formelle E-Mail?|Mit freundlichen Grüßen|Bis gestern|Hallo zusammen
+Was sagst du, wenn du den Preis wissen willst?|Was kostet das?|Woher kommen Sie?|Wie heißen Sie?
+Was sagst du zu einer Person, die du nicht kennst?|Können Sie mir helfen?|Kannst er mir helfen?|Können ich Sie helfen?
+„Gehen Sie geradeaus, dann links.“ Was machst du zuerst?|Ich gehe geradeaus.|Ich gehe nach links.|Ich gehe nach rechts.
+Du möchtest im Café bezahlen. Was sagst du?|Die Rechnung, bitte.|Eine Fahrkarte, bitte.|Noch eine Tasse, bitte.
+# Wiederholung: Vergangenheit und Alltag
+Gestern ___ ich zu Hause. (sein)|war|bin|warst
+Gestern ___ wir keine Zeit. (haben)|hatten|haben|hattet
+Welcher Satz stimmt?|Ich habe gestern Brot gekauft.|Ich bin gestern Brot gekauft.|Ich habe gestern Brot kaufen.
+Welcher Satz stimmt?|Wir sind mit dem Bus gefahren.|Wir haben mit dem Bus gefahren.|Wir sind mit dem Bus fahren.
+Gestern ___ Lina im Café. (sein)|war|ist|waren
+Was passt? „Ich trinke keinen Kaffee, ___ Tee.“|sondern|oder|weil
+___ Tasche gehört Lina. (Diese Tasche gehört ihr.)|Ihre|Sein|Unser
+Die Kinder spielen. Ich sehe ___.|sie|ihm|ihr
+„Die Apotheke ist gegenüber vom Bahnhof.“ Wo ist sie?|Auf der anderen Straßenseite.|Hinter dem Bahnhof.|Im Bahnhof.
+Welche Antwort passt? „Danke für Ihre Hilfe!“|Gern geschehen!|Guten Appetit!|Herzlichen Glückwunsch!
+# Buchstaben, Wörter und Alltag
+Wie buchstabiert man „Tee“?|T – E – E|T – E – I|D – E – E
+In welchem Wort steht ein „ü“?|müde|milde|Mode
+In welchem Wort steht ein „ß“?|Straße|Apfel|Meer
+„Ich arbeite von neun bis fünf.“ Wann beginnt die Arbeit?|Um neun.|Um fünf.|Um eins.
+Du nimmst den Zug. Was kaufst du am Bahnhof?|Eine Fahrkarte.|Eine Rechnung.|Eine Zeitung für die Schule.
+Welche Antwort passt? „Was machst du gern?“|Ich spiele gern Fußball.|Ich bin 25 Jahre alt.|Ich komme aus Deutschland.
+Was passt? „Meine Schwester und ich ___ lernen.“|möchten|möchte|möchtest
+Was passt? „Ich habe ___ Auto.“|kein|nicht|keinen
+
