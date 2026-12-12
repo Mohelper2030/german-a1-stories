@@ -1,0 +1,48 @@
+{
+  "slug": "der-neue-nachbar",
+  "title_de": "Der neue Nachbar",
+  "title_ar": "قصة الجار الجديد",
+  "date": "2026-12-12",
+  "level": "A1",
+  "pdf": "pdfs/قصة الجار الجديد.pdf",
+  "paragraphs": [
+    "Am Montag kommt ein neuer Nachbar. Er heißt Tarek. Er kommt aus Tunesien. Tarek hat viele Kisten. Die Kisten sind sehr schwer.",
+    "Lisa wohnt im dritten Stock. Sie sieht Tarek im Hof. Sie sagt: „Hallo! Kann ich helfen?“ Tarek lacht: „Ja, gern. Danke!“ Sie tragen die Kisten zusammen in die Wohnung.",
+    "Die Wohnung ist noch leer. Es gibt nur ein Bett und einen Tisch. Um sechs Uhr sind sie fertig. Lisa macht Tee. Sie trinken Tee am Fenster und sprechen über die Stadt.",
+    "Tarek arbeitet in einer Bäckerei. Er beginnt um fünf Uhr morgens. „Das ist sehr früh!“, sagt Lisa. Am Abend klingelt Tarek an ihrer Tür. Er bringt frisches Brot. „Das Brot ist für dich. Danke für die Hilfe!“ Lisa freut sich sehr."
+  ],
+  "vocab": [
+    ["der Nachbar", "الجار"],
+    ["die Kiste", "الصندوق"],
+    ["schwer", "ثقيل"],
+    ["der Stock", "الطابق"],
+    ["der Hof", "الفناء"],
+    ["helfen", "يساعد"],
+    ["tragen", "يحمل"],
+    ["zusammen", "معًا"],
+    ["die Wohnung", "الشقة"],
+    ["leer", "فارغ"],
+    ["das Bett", "السرير"],
+    ["der Tisch", "الطاولة"],
+    ["fertig", "جاهز / خلص"],
+    ["der Tee", "الشاي"],
+    ["sprechen", "يتكلم"],
+    ["die Stadt", "المدينة"],
+    ["die Bäckerei", "المخبز"],
+    ["beginnen", "يبدأ"],
+    ["früh", "مبكرًا"],
+    ["klingeln", "يرن الجرس"],
+    ["frisch", "طازج"],
+    ["das Brot", "الخبز"],
+    ["die Hilfe", "المساعدة"],
+    ["sich freuen", "يفرح"]
+  ],
+  "questions": [
+    {"q": "Wann kommt der neue Nachbar?", "ar": "إمتى بييجي الجار الجديد؟", "options": ["Am Montag.", "Am Dienstag.", "Am Sonntag."], "correct": 0, "meaning_ar": "يوم الاثنين."},
+    {"q": "Woher kommt Tarek?", "ar": "طارق جاي منين؟", "options": ["Aus Tunesien.", "Aus Ägypten.", "Aus Deutschland."], "correct": 0, "meaning_ar": "من تونس."},
+    {"q": "Was macht Lisa?", "ar": "ليزا بتعمل إيه؟", "options": ["Sie kocht Essen.", "Sie hilft ihm.", "Sie geht zur Arbeit."], "correct": 1, "meaning_ar": "بتساعده."},
+    {"q": "Wie ist die Wohnung?", "ar": "الشقة عاملة إزاي؟", "options": ["Groß und voll.", "Noch fast leer.", "Sehr alt."], "correct": 1, "meaning_ar": "لسه فاضية تقريبًا."},
+    {"q": "Wo arbeitet Tarek?", "ar": "طارق بيشتغل فين؟", "options": ["In einer Bäckerei.", "In einer Schule.", "Im Supermarkt."], "correct": 0, "meaning_ar": "في مخبز."},
+    {"q": "Was bringt Tarek am Abend?", "ar": "طارق بيجيب إيه بالليل؟", "options": ["Blumen.", "Frisches Brot.", "Einen Kuchen."], "correct": 1, "meaning_ar": "خبز طازج."}
+  ]
+}
