@@ -1,0 +1,48 @@
+{
+  "slug": "die-pruefung",
+  "title_de": "Die Prüfung",
+  "title_ar": "قصة الامتحان",
+  "date": "2026-12-13",
+  "level": "A1",
+  "pdf": "pdfs/قصة الامتحان.pdf",
+  "paragraphs": [
+    "Heute ist Montag. Lisa hat eine Prüfung in Deutsch. Die Prüfung beginnt um neun Uhr. Lisa steht um sechs Uhr auf.",
+    "Sie frühstückt schnell. Dann nimmt sie ihre Tasche und geht zur Schule. Die Schule ist nicht weit. Sie geht zu Fuß.",
+    "Vor der Schule wartet ihr Freund Omar. „Hast du einen Stift?“, fragt Lisa. „Mein Stift ist zu Hause.“ Omar lacht und gibt ihr einen blauen Stift.",
+    "Die Prüfung ist schwer, aber Lisa ist ruhig. Sie liest die Fragen langsam und schreibt viel. Um elf Uhr ist die Prüfung zu Ende. Lisa ist müde, aber sie ist froh. Am Abend essen Lisa und Omar Pizza. „Danke für den Stift!“, sagt Lisa."
+  ],
+  "vocab": [
+    ["die Prüfung", "الامتحان"],
+    ["heute", "النهارده"],
+    ["aufstehen", "يقوم من النوم"],
+    ["frühstücken", "يفطر"],
+    ["schnell", "بسرعة"],
+    ["die Tasche", "الشنطة"],
+    ["die Schule", "المدرسة"],
+    ["weit", "بعيد"],
+    ["zu Fuß", "على القدمين"],
+    ["warten", "ينتظر"],
+    ["der Stift", "القلم"],
+    ["zu Hause", "في البيت"],
+    ["geben", "يعطي"],
+    ["blau", "أزرق"],
+    ["schwer", "صعب / ثقيل"],
+    ["ruhig", "هادي"],
+    ["langsam", "ببطء"],
+    ["schreiben", "يكتب"],
+    ["zu Ende", "خلص / انتهى"],
+    ["müde", "متعب"],
+    ["froh", "مبسوط"],
+    ["die Pizza", "البيتزا"],
+    ["essen", "يأكل"],
+    ["fragen", "يسأل"]
+  ],
+  "questions": [
+    {"q": "Wann beginnt die Prüfung?", "ar": "الامتحان بيبدأ إمتى؟", "options": ["Um neun Uhr.", "Um zehn Uhr.", "Um elf Uhr."], "correct": 0, "meaning_ar": "الساعة تسعة."},
+    {"q": "Wie geht Lisa zur Schule?", "ar": "ليزا بتروح المدرسة إزاي؟", "options": ["Mit dem Bus.", "Zu Fuß.", "Mit dem Fahrrad."], "correct": 1, "meaning_ar": "على القدمين."},
+    {"q": "Was braucht Lisa?", "ar": "ليزا محتاجة إيه؟", "options": ["Ein Buch.", "Einen Stift.", "Ein Heft."], "correct": 1, "meaning_ar": "قلم."},
+    {"q": "Wer gibt Lisa den Stift?", "ar": "مين اللي بيدي ليزا القلم؟", "options": ["Omar.", "Der Lehrer.", "Ihre Mutter."], "correct": 0, "meaning_ar": "عمر."},
+    {"q": "Wie ist die Prüfung?", "ar": "الامتحان عامل إزاي؟", "options": ["Leicht.", "Schwer.", "Kurz."], "correct": 1, "meaning_ar": "صعب."},
+    {"q": "Was machen Lisa und Omar am Abend?", "ar": "ليزا وعمر بيعملوا إيه بالليل؟", "options": ["Sie essen Pizza.", "Sie gehen ins Kino.", "Sie lernen Deutsch."], "correct": 0, "meaning_ar": "بياكلوا بيتزا."}
+  ]
+}
