@@ -1,0 +1,51 @@
+{
+  "slug": "der-kleine-hund",
+  "title_de": "Der kleine Hund",
+  "title_ar": "قصة الكلب الصغير",
+  "date": "2026-12-14",
+  "level": "A1",
+  "pdf": "pdfs/قصة الكلب الصغير.pdf",
+  "paragraphs": [
+    "Am Samstag spielt Amir im Park. Plötzlich hört er ein kleines Geräusch. Unter der Bank sitzt ein kleiner Hund. Der Hund ist braun und weiß und sehr dünn.",
+    "Amir hat kein Wasser. Er geht nach Hause und kommt mit einer Schüssel Wasser zurück. Der Hund trinkt alles. Dann leckt er Amirs Hand.",
+    "Am Halsband ist ein Schild. Amir liest: „Bruno, Familie Weber, Tel. 12 34 56“. Amir ruft an. Eine Frau antwortet. Sie weint fast: „Bruno! Wir suchen ihn seit gestern!“",
+    "Zwanzig Minuten später kommt die Familie. Bruno springt und wedelt mit dem Schwanz. Familie Weber dankt Amir. Am Abend bringt sie ihm einen Kuchen. Amir ist sehr glücklich."
+  ],
+  "vocab": [
+    ["der Park", "الحديقة العامة"],
+    ["spielen", "يلعب"],
+    ["plötzlich", "فجأة"],
+    ["das Geräusch", "الصوت"],
+    ["die Bank", "المقعد / الكنبة"],
+    ["der Hund", "الكلب"],
+    ["braun", "بُني"],
+    ["dünn", "رفيع"],
+    ["das Wasser", "الماء"],
+    ["die Schüssel", "السلطانية"],
+    ["zurückkommen", "يرجع"],
+    ["trinken", "يشرب"],
+    ["lecken", "يلحس"],
+    ["die Hand", "الإيد"],
+    ["das Halsband", "الطوق"],
+    ["das Schild", "اللافتة"],
+    ["anrufen", "يتصل هاتفيًا"],
+    ["antworten", "يرد"],
+    ["weinen", "يعيط"],
+    ["suchen", "يدوّر على"],
+    ["seit", "من (وقت)"],
+    ["springen", "ينط"],
+    ["wedeln", "يهز ديله"],
+    ["der Schwanz", "الديل"],
+    ["danken", "يشكر"],
+    ["der Kuchen", "الكيكة"],
+    ["glücklich", "مبسوط"]
+  ],
+  "questions": [
+    {"q": "Wo ist Amir am Samstag?", "ar": "عمير فين يوم السبت؟", "options": ["Im Park.", "Im Café.", "In der Schule."], "correct": 0, "meaning_ar": "في الحديقة."},
+    {"q": "Wo sitzt der Hund?", "ar": "الكلب قاعد فين؟", "options": ["Auf dem Baum.", "Unter der Bank.", "Im Haus."], "correct": 1, "meaning_ar": "تحت المقعد."},
+    {"q": "Was bringt Amir für den Hund?", "ar": "عمير بيجيب إيه للكلب؟", "options": ["Brot.", "Milch.", "Wasser."], "correct": 2, "meaning_ar": "ماء."},
+    {"q": "Was steht auf dem Schild?", "ar": "مكتوب إيه على اللافتة؟", "options": ["Ein Name und eine Telefonnummer.", "Ein Preis.", "Eine Adresse."], "correct": 0, "meaning_ar": "اسم ورقم تليفون."},
+    {"q": "Seit wann sucht die Familie den Hund?", "ar": "العيلة بتدوّر على الكلب من إمتى؟", "options": ["Seit einer Woche.", "Seit gestern.", "Seit heute Morgen."], "correct": 1, "meaning_ar": "من إمبارح."},
+    {"q": "Was bringt die Familie am Abend?", "ar": "العيلة بتجيب إيه بالليل؟", "options": ["Einen Kuchen.", "Blumen.", "Geld."], "correct": 0, "meaning_ar": "كيكة."}
+  ]
+}
