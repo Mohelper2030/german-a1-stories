@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ein Kuchen für Oma | قصصي الألمانية</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../archive.html">← كل القصص</a>
+  <h1 class="title-de">Ein Kuchen für Oma</h1>
+  <h2 class="title-ar">قصة كعكة لجدتي</h2>
+  <div class="dateline">المستوى A1 · 2026-12-15 · القصة 6</div>
+
+  <div class="story" lang="de" dir="ltr">
+      <p>Heute hat meine Oma Geburtstag. Sie wird siebzig. Mein Bruder Ben und ich backen einen Kuchen für sie. Wir haben Mehl, Zucker und zwei Eier. Aber wir haben keine Milch.</p>
+      <p>Ben geht zum Supermarkt. Der Supermarkt ist heute zu. Neben dem Supermarkt ist ein kleiner Laden. Dort kauft Ben eine Flasche Milch. Um elf Uhr ist er wieder zu Hause.</p>
+      <p>Wir backen den Kuchen. Um zwei Uhr ist der Kuchen fertig. Er riecht gut. Wir nehmen den Kuchen mit und fahren mit dem Bus zu Oma.</p>
+      <p>Oma öffnet die Tür. Wir sagen: „Alles Gute zum Geburtstag!“ Oma lacht. Auf ihrem Tisch steht schon ein Kuchen. Jetzt haben wir zwei Kuchen. Oma sagt: „Dann rufe ich die Nachbarn an!“</p>
+  </div>
+
+  <a class="back words-link" href="#words">اسمع كلمات القصة ومعانيها 🔊</a>
+  <h3 class="section-title">أسئلة القصة</h3>
+  <p>اختار الإجابة. لو غلطت، هتشوف معنى السؤال والإجابة الصح.</p>
+    <div class="q" id="q1" data-c="1" data-prompt="الجدة هتتم كام سنة؟" data-meaning="سبعين سنة.">
+      <div class="qde" lang="de">1. Wie alt wird Oma?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Sechzig.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Siebzig.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Achtzig.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q2" data-c="0" data-prompt="إيه اللي مش موجود عندهم؟" data-meaning="الحليب.">
+      <div class="qde" lang="de">2. Was haben die beiden nicht?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Milch.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Eier.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zucker.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q3" data-c="2" data-prompt="بن بيشتري الحليب منين؟" data-meaning="من محل صغير.">
+      <div class="qde" lang="de">3. Wo kauft Ben Milch?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Im Supermarkt.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">In der Bäckerei.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">In einem kleinen Laden.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q4" data-c="0" data-prompt="الكيكة بتكون جاهزة الساعة كام؟" data-meaning="الساعة اتنين.">
+      <div class="qde" lang="de">4. Wann ist der Kuchen fertig?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Um zwei Uhr.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Um elf Uhr.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Um drei Uhr.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q5" data-c="1" data-prompt="بيروحوا لجدتهم بإيه؟" data-meaning="بالحافلة.">
+      <div class="qde" lang="de">5. Wie fahren die beiden zu Oma?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Mit dem Zug.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Mit dem Bus.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Mit dem Fahrrad.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q6" data-c="2" data-prompt="في الآخر بقى عندهم كام كيكة؟" data-meaning="كيكتين.">
+      <div class="qde" lang="de">6. Wie viele Kuchen haben sie am Ende?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Einen Kuchen.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Drei Kuchen.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zwei Kuchen.</button>
+      <div class="fb" role="status"></div>
+    </div>
+  <h3 class="section-title" id="words">راجع الكلمات</h3>
+  <p>اضغط على الكلمة عشان تسمع نطقها بالألماني وتشوف معناها بالعربي.</p>
+  <audio id="word-audio" preload="none"></audio>
+  <p id="audio-status" role="status" hidden></p>
+  <div class="vocab">
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/36d0afd568fd64eab38971f7.mp3"><bdi lang="de">der Geburtstag</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">عيد الميلاد <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/ec8bafc45bff581600f08f52.mp3"><bdi lang="de">die Oma</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الجدة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/50ddac9d45bec371891ee817.mp3"><bdi lang="de">der Bruder</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الأخ <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/5486229e90b12ab625d5e3dc.mp3"><bdi lang="de">backen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يخبز <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/dc833af2a8fbea2080159a87.mp3"><bdi lang="de">der Kuchen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الكعكة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/12d03d6c4762f94380adeb26.mp3"><bdi lang="de">das Mehl</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الدقيق <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/c2b9a67b09467a3aad86594f.mp3"><bdi lang="de">der Zucker</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">السكر <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/8d255fb7427473aab0f98b6f.mp3"><bdi lang="de">das Ei</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">البيضة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/642bfc60d62752e4140f89b4.mp3"><bdi lang="de">die Milch</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الحليب <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/8d2b3c78034da59645fd1f65.mp3"><bdi lang="de">der Supermarkt</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">السوبر ماركت <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/646e6187f8328468a280ef12.mp3"><bdi lang="de">zu sein</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يكون مغلقًا <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/58ff7c1bdb017077e3629757.mp3"><bdi lang="de">der Laden</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">المحل <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/37b35f6045c9433ec5adc1d4.mp3"><bdi lang="de">die Flasche</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الزجاجة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/ea0ed114e25b8231ea2442b4.mp3"><bdi lang="de">fertig</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">جاهز <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/1517384c7956110bbc6c5f64.mp3"><bdi lang="de">gut riechen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">رائحته طيبة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/241a59a3012c832811808c4d.mp3"><bdi lang="de">mitnehmen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يأخذ معه <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/56ecddeff36fd950b630e63e.mp3"><bdi lang="de">der Bus</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الحافلة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/730ced8e7a06f7ee0142fc76.mp3"><bdi lang="de">öffnen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يفتح <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/b85c476b8bdc6366c1ce26c7.mp3"><bdi lang="de">die Tür</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الباب <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/8b5b62f219164346b6584112.mp3"><bdi lang="de">der Tisch</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الطاولة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/1016c036821f4f8cb4fee278.mp3"><bdi lang="de">der Nachbar</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الجار <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/16ae5d2b0e2c740560e7993d.mp3"><bdi lang="de">anrufen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يتصل هاتفيًا <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+  </div>
+
+<a class="pdf-link" href="../pdfs/%D9%82%D8%B5%D8%A9%20%D9%83%D8%B9%D9%83%D8%A9%20%D9%84%D8%AC%D8%AF%D8%AA%D9%8A.pdf" download>تحميل القصة PDF</a>
+
+  <footer>قصص قصيرة بمستوى A1 | كل يوم قصة جديدة</footer>
+</div>
+<script>
+function hearWord(control){
+  const player = document.getElementById('word-audio');
+  const status = document.getElementById('audio-status');
+  status.hidden = true;
+  player.pause();
+  player.src = control.dataset.audio;
+  player.play().catch(error => {
+    if (error.name === 'AbortError') return;
+    status.hidden = false;
+    status.textContent = 'الصوت ما اشتغلش. جرّب تضغط على الكلمة تاني.';
+  });
+}
+function pick(btn){
+  var box = btn.closest('.q');
+  if(box.dataset.done) return;
+  box.dataset.done = '1';
+  var correct = Number(box.dataset.c);
+  var btns = Array.from(box.querySelectorAll('.opt'));
+  var right = btn === btns[correct];
+  btns[correct].classList.add('correct');
+  if (!right) btn.classList.add('wrong');
+  var fb = box.querySelector('.fb');
+  fb.className = right ? 'fb ok' : 'fb no';
+  if (right) {
+    fb.textContent = 'إجابة صحيحة ✓';
+  } else {
+    var answer = document.createElement('bdi');
+    answer.lang = 'de';
+    answer.textContent = btns[correct].textContent;
+    fb.append('الإجابة الصحيحة: ', answer, '. معنى الإجابة: ' + box.dataset.meaning + '. معنى السؤال: ' + box.dataset.prompt);
+  }
+
+}
+</script>
+</body>
+</html>

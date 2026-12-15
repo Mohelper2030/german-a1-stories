@@ -1,0 +1,32 @@
+{
+  "slug": "ein-kuchen-fuer-oma",
+  "title_de": "Ein Kuchen für Oma",
+  "title_ar": "قصة كعكة لجدتي",
+  "date": "2026-12-15",
+  "level": "A1",
+  "pdf": "pdfs/قصة كعكة لجدتي.pdf",
+  "paragraphs": [
+    "Heute hat meine Oma Geburtstag. Sie wird siebzig. Mein Bruder Ben und ich backen einen Kuchen für sie. Wir haben Mehl, Zucker und zwei Eier. Aber wir haben keine Milch.",
+    "Ben geht zum Supermarkt. Der Supermarkt ist heute zu. Neben dem Supermarkt ist ein kleiner Laden. Dort kauft Ben eine Flasche Milch. Um elf Uhr ist er wieder zu Hause.",
+    "Wir backen den Kuchen. Um zwei Uhr ist der Kuchen fertig. Er riecht gut. Wir nehmen den Kuchen mit und fahren mit dem Bus zu Oma.",
+    "Oma öffnet die Tür. Wir sagen: „Alles Gute zum Geburtstag!“ Oma lacht. Auf ihrem Tisch steht schon ein Kuchen. Jetzt haben wir zwei Kuchen. Oma sagt: „Dann rufe ich die Nachbarn an!“"
+  ],
+  "vocab": [
+    ["der Geburtstag", "عيد الميلاد"], ["die Oma", "الجدة"], ["der Bruder", "الأخ"],
+    ["backen", "يخبز"], ["der Kuchen", "الكعكة"], ["das Mehl", "الدقيق"],
+    ["der Zucker", "السكر"], ["das Ei", "البيضة"], ["die Milch", "الحليب"],
+    ["der Supermarkt", "السوبر ماركت"], ["zu sein", "يكون مغلقًا"],
+    ["der Laden", "المحل"], ["die Flasche", "الزجاجة"], ["fertig", "جاهز"],
+    ["gut riechen", "رائحته طيبة"], ["mitnehmen", "يأخذ معه"], ["der Bus", "الحافلة"],
+    ["öffnen", "يفتح"], ["die Tür", "الباب"], ["der Tisch", "الطاولة"],
+    ["der Nachbar", "الجار"], ["anrufen", "يتصل هاتفيًا"]
+  ],
+  "questions": [
+    {"q":"Wie alt wird Oma?","ar":"الجدة هتتم كام سنة؟","options":["Sechzig.","Siebzig.","Achtzig."],"correct":1,"meaning_ar":"سبعين سنة."},
+    {"q":"Was haben die beiden nicht?","ar":"إيه اللي مش موجود عندهم؟","options":["Milch.","Eier.","Zucker."],"correct":0,"meaning_ar":"الحليب."},
+    {"q":"Wo kauft Ben Milch?","ar":"بن بيشتري الحليب منين؟","options":["Im Supermarkt.","In der Bäckerei.","In einem kleinen Laden."],"correct":2,"meaning_ar":"من محل صغير."},
+    {"q":"Wann ist der Kuchen fertig?","ar":"الكيكة بتكون جاهزة الساعة كام؟","options":["Um zwei Uhr.","Um elf Uhr.","Um drei Uhr."],"correct":0,"meaning_ar":"الساعة اتنين."},
+    {"q":"Wie fahren die beiden zu Oma?","ar":"بيروحوا لجدتهم بإيه؟","options":["Mit dem Zug.","Mit dem Bus.","Mit dem Fahrrad."],"correct":1,"meaning_ar":"بالحافلة."},
+    {"q":"Wie viele Kuchen haben sie am Ende?","ar":"في الآخر بقى عندهم كام كيكة؟","options":["Einen Kuchen.","Drei Kuchen.","Zwei Kuchen."],"correct":2,"meaning_ar":"كيكتين."}
+  ]
+}
