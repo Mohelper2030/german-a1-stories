@@ -1,0 +1,164 @@
+{
+  "slug": "der-verlorene-rucksack",
+  "title_de": "Der verlorene Rucksack",
+  "title_ar": "قصة الحقيبة المفقودة",
+  "date": "2026-12-16",
+  "level": "A1",
+  "pdf": "pdfs/قصة الحقيبة المفقودة.pdf",
+  "paragraphs": [
+    "Am Morgen fährt Ali mit dem Zug nach Kairo. Er hat einen blauen Rucksack. Im Rucksack sind ein Buch, ein Apfel und seine Fahrkarte.",
+    "Am Bahnhof steigt Ali aus. Er ist sehr müde. Er geht schnell nach Hause. Zu Hause sucht er seinen Rucksack. Er ist nicht da! Ali ist traurig. Im Rucksack ist auch sein Handy.",
+    "Ali ruft den Bahnhof an. Eine Frau sagt: „Ja, hier ist ein blauer Rucksack. Er steht am Sitz.“ Ali fährt mit dem Bus zurück. Die Frau gibt ihm den Rucksack. Ali sagt: „Vielen Dank!“",
+    "Im Rucksack ist alles da: das Buch, der Apfel und die Fahrkarte. Aber das Handy ist nicht im Rucksack. Das Handy ist in seiner Jackentasche. Ali lacht und geht nach Hause."
+  ],
+  "vocab": [
+    [
+      "der Rucksack",
+      "حقيبة الظهر"
+    ],
+    [
+      "der Zug",
+      "القطار"
+    ],
+    [
+      "der Bahnhof",
+      "محطة القطار"
+    ],
+    [
+      "aussteigen",
+      "ينزل من المركبة"
+    ],
+    [
+      "müde",
+      "متعب"
+    ],
+    [
+      "suchen",
+      "يبحث عن"
+    ],
+    [
+      "traurig",
+      "حزين"
+    ],
+    [
+      "das Handy",
+      "الموبايل"
+    ],
+    [
+      "anrufen",
+      "يتصل هاتفيًا"
+    ],
+    [
+      "der Sitz",
+      "المقعد"
+    ],
+    [
+      "zurückfahren",
+      "يعود بالمركبة"
+    ],
+    [
+      "geben",
+      "يعطي"
+    ],
+    [
+      "danken",
+      "يشكر"
+    ],
+    [
+      "die Fahrkarte",
+      "تذكرة السفر"
+    ],
+    [
+      "der Apfel",
+      "التفاحة"
+    ],
+    [
+      "das Buch",
+      "الكتاب"
+    ],
+    [
+      "die Jackentasche",
+      "جيب الجاكيت"
+    ],
+    [
+      "lachen",
+      "يضحك"
+    ],
+    [
+      "der Morgen",
+      "الصباح"
+    ],
+    [
+      "schnell",
+      "بسرعة"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Womit fährt Ali nach Kairo?",
+      "ar": "علي بيروح القاهرة بإيه؟",
+      "options": [
+        "Mit dem Bus.",
+        "Mit dem Zug.",
+        "Mit dem Auto."
+      ],
+      "correct": 1,
+      "meaning_ar": "بالقطار."
+    },
+    {
+      "q": "Welche Farbe hat der Rucksack?",
+      "ar": "لون الحقيبة إيه؟",
+      "options": [
+        "Blau.",
+        "Rot.",
+        "Schwarz."
+      ],
+      "correct": 0,
+      "meaning_ar": "أزرق."
+    },
+    {
+      "q": "Was ist nicht im Rucksack?",
+      "ar": "إيه اللي مش جوه الحقيبة؟",
+      "options": [
+        "Ein Apfel.",
+        "Ein Buch.",
+        "Ein Handy."
+      ],
+      "correct": 2,
+      "meaning_ar": "الموبايل."
+    },
+    {
+      "q": "Wo ist der Rucksack?",
+      "ar": "الحقيبة فين؟",
+      "options": [
+        "Am Sitz im Zug.",
+        "Zu Hause.",
+        "Im Bus."
+      ],
+      "correct": 0,
+      "meaning_ar": "على المقعد في القطار."
+    },
+    {
+      "q": "Wie fährt Ali zum Bahnhof zurück?",
+      "ar": "علي رجع المحطة بإيه؟",
+      "options": [
+        "Mit dem Zug.",
+        "Mit dem Bus.",
+        "Mit dem Fahrrad."
+      ],
+      "correct": 1,
+      "meaning_ar": "بالباص."
+    },
+    {
+      "q": "Wo ist das Handy am Ende?",
+      "ar": "الموبايل فين في الآخر؟",
+      "options": [
+        "Im Rucksack.",
+        "Zu Hause auf dem Tisch.",
+        "In der Jackentasche."
+      ],
+      "correct": 2,
+      "meaning_ar": "في جيب الجاكيت."
+    }
+  ]
+}
