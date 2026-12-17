@@ -1,0 +1,176 @@
+{
+  "slug": "der-erste-schnee",
+  "title_de": "Der erste Schnee",
+  "title_ar": "قصة أول ثلج",
+  "date": "2026-12-17",
+  "level": "A1",
+  "pdf": "pdfs/قصة أول ثلج.pdf",
+  "paragraphs": [
+    "Heute ist es sehr kalt. Am Morgen schneit es. Lena steht am Fenster und sieht den weißen Schnee. Sie freut sich sehr.",
+    "Lena zieht ihre Jacke an. Sie nimmt eine Mütze, einen Schal und ihre Handschuhe. Dann geht sie in den Garten.",
+    "Ihr Bruder Tom kommt auch. Die beiden bauen einen Schneemann. Der Schneemann hat eine Karotte als Nase und einen alten Hut auf dem Kopf.",
+    "Am Abend gehen sie ins Haus. Mama kocht eine warme Suppe. Sie essen und trinken heißen Tee. Dann sagt Lena: „Der Winter ist schön!“"
+  ],
+  "vocab": [
+    [
+      "der Schnee",
+      "الثلج"
+    ],
+    [
+      "schneien",
+      "ينزل الثلج"
+    ],
+    [
+      "kalt",
+      "بارد"
+    ],
+    [
+      "das Fenster",
+      "الشباك"
+    ],
+    [
+      "weiß",
+      "أبيض"
+    ],
+    [
+      "sich freuen",
+      "يفرح"
+    ],
+    [
+      "anziehen",
+      "يلبس"
+    ],
+    [
+      "die Jacke",
+      "الجاكيت"
+    ],
+    [
+      "die Mütze",
+      "الطاقية"
+    ],
+    [
+      "der Schal",
+      "الكوفية"
+    ],
+    [
+      "die Handschuhe",
+      "الجوانتي"
+    ],
+    [
+      "der Garten",
+      "الحديقة"
+    ],
+    [
+      "der Bruder",
+      "الأخ"
+    ],
+    [
+      "bauen",
+      "يبني"
+    ],
+    [
+      "der Schneemann",
+      "رجل الثلج"
+    ],
+    [
+      "die Karotte",
+      "الجزراية"
+    ],
+    [
+      "die Nase",
+      "الأنف"
+    ],
+    [
+      "der Hut",
+      "القبعة"
+    ],
+    [
+      "der Kopf",
+      "الرأس"
+    ],
+    [
+      "kochen",
+      "يطبخ"
+    ],
+    [
+      "die Suppe",
+      "الشوربة"
+    ],
+    [
+      "der Tee",
+      "الشاي"
+    ],
+    [
+      "der Winter",
+      "الشتاء"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wie ist das Wetter am Morgen?",
+      "ar": "الجو الصبح عامل إيه؟",
+      "options": [
+        "Es regnet.",
+        "Es schneit.",
+        "Die Sonne scheint."
+      ],
+      "correct": 1,
+      "meaning_ar": "بينزل ثلج."
+    },
+    {
+      "q": "Was sieht Lena am Fenster?",
+      "ar": "لينا شافت إيه من الشباك؟",
+      "options": [
+        "Den weißen Schnee.",
+        "Einen Hund.",
+        "Ein Auto."
+      ],
+      "correct": 0,
+      "meaning_ar": "الثلج الأبيض."
+    },
+    {
+      "q": "Was nimmt Lena mit in den Garten?",
+      "ar": "لينا خدت إيه معاها للحديقة؟",
+      "options": [
+        "Einen Regenschirm.",
+        "Einen Ball.",
+        "Mütze, Schal und Handschuhe."
+      ],
+      "correct": 2,
+      "meaning_ar": "الطاقية والكوفية والجوانتي."
+    },
+    {
+      "q": "Was bauen Lena und Tom?",
+      "ar": "لينا وتوم بيبنوا إيه؟",
+      "options": [
+        "Einen Schneemann.",
+        "Ein Haus.",
+        "Einen Tisch."
+      ],
+      "correct": 0,
+      "meaning_ar": "رجل ثلج."
+    },
+    {
+      "q": "Was hat der Schneemann als Nase?",
+      "ar": "أنف رجل الثلج إيه؟",
+      "options": [
+        "Eine Kartoffel.",
+        "Eine Karotte.",
+        "Ein Apfel."
+      ],
+      "correct": 1,
+      "meaning_ar": "جزراية."
+    },
+    {
+      "q": "Was macht Mama am Abend?",
+      "ar": "ماما بتعمل إيه بالليل؟",
+      "options": [
+        "Sie kocht eine warme Suppe.",
+        "Sie liest ein Buch.",
+        "Sie schläft."
+      ],
+      "correct": 0,
+      "meaning_ar": "بتطبخ شوربة سخنة."
+    }
+  ]
+}
