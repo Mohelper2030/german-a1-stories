@@ -1,0 +1,176 @@
+{
+  "slug": "im-restaurant",
+  "title_de": "Im Restaurant",
+  "title_ar": "قصة في المطعم",
+  "date": "2026-12-18",
+  "level": "A1",
+  "pdf": "pdfs/قصة في المطعم.pdf",
+  "paragraphs": [
+    "Am Freitagabend geht Sara mit ihrer Freundin Mia in ein Restaurant. Das Restaurant ist klein und warm. Die beiden bekommen einen Tisch am Fenster.",
+    "Der Kellner bringt die Speisekarte. Sara möchte eine Pizza mit Käse. Mia nimmt einen Salat und ein Glas Wasser.",
+    "Nach zwanzig Minuten kommt das Essen. Die Pizza ist heiß und sehr lecker. Sara und Mia essen langsam und sprechen über die Arbeit.",
+    "Am Ende bringt der Kellner die Rechnung. Mia bezahlt mit Karte und gibt ihm fünf Euro. Dann gehen die beiden nach Hause."
+  ],
+  "vocab": [
+    [
+      "das Restaurant",
+      "المطعم"
+    ],
+    [
+      "der Freitag",
+      "يوم الجمعة"
+    ],
+    [
+      "die Freundin",
+      "الصديقة"
+    ],
+    [
+      "der Tisch",
+      "الترابيزة"
+    ],
+    [
+      "der Kellner",
+      "الجرسون"
+    ],
+    [
+      "bringen",
+      "يجيب"
+    ],
+    [
+      "die Speisekarte",
+      "قائمة الطعام"
+    ],
+    [
+      "möchten",
+      "يريد"
+    ],
+    [
+      "die Pizza",
+      "البيتزا"
+    ],
+    [
+      "der Käse",
+      "الجبنة"
+    ],
+    [
+      "der Salat",
+      "السلطة"
+    ],
+    [
+      "das Glas",
+      "الكوباية"
+    ],
+    [
+      "das Wasser",
+      "المية"
+    ],
+    [
+      "das Essen",
+      "الأكل"
+    ],
+    [
+      "heiß",
+      "سخن"
+    ],
+    [
+      "lecker",
+      "لذيذ"
+    ],
+    [
+      "essen",
+      "يأكل"
+    ],
+    [
+      "sprechen",
+      "يتكلم"
+    ],
+    [
+      "die Arbeit",
+      "الشغل"
+    ],
+    [
+      "die Rechnung",
+      "الحساب"
+    ],
+    [
+      "bezahlen",
+      "يدفع"
+    ],
+    [
+      "die Karte",
+      "الكارت"
+    ],
+    [
+      "das Geld",
+      "الفلوس"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Mit wem geht Sara ins Restaurant?",
+      "ar": "سارة راحت المطعم مع مين؟",
+      "options": [
+        "Mit ihrer Mutter.",
+        "Mit ihrer Freundin Mia.",
+        "Allein."
+      ],
+      "correct": 1,
+      "meaning_ar": "مع صاحبتها ميا."
+    },
+    {
+      "q": "Wo ist ihr Tisch?",
+      "ar": "ترابيزتهم فين؟",
+      "options": [
+        "Am Fenster.",
+        "In der Küche.",
+        "Draußen."
+      ],
+      "correct": 0,
+      "meaning_ar": "عند الشباك."
+    },
+    {
+      "q": "Was möchte Sara essen?",
+      "ar": "سارة عايزة تاكل إيه؟",
+      "options": [
+        "Einen Salat.",
+        "Eine Suppe.",
+        "Eine Pizza mit Käse."
+      ],
+      "correct": 2,
+      "meaning_ar": "بيتزا بالجبنة."
+    },
+    {
+      "q": "Was trinkt Mia?",
+      "ar": "ميا بتشرب إيه؟",
+      "options": [
+        "Wasser.",
+        "Tee.",
+        "Kaffee."
+      ],
+      "correct": 0,
+      "meaning_ar": "مية."
+    },
+    {
+      "q": "Worüber sprechen die beiden?",
+      "ar": "الاتنين بيتكلموا عن إيه؟",
+      "options": [
+        "Über den Urlaub.",
+        "Über die Arbeit.",
+        "Über das Wetter."
+      ],
+      "correct": 1,
+      "meaning_ar": "عن الشغل."
+    },
+    {
+      "q": "Wie bezahlt Mia?",
+      "ar": "ميا دفعت إزاي؟",
+      "options": [
+        "Mit Karte.",
+        "Mit Bargeld.",
+        "Sie bezahlt nicht."
+      ],
+      "correct": 0,
+      "meaning_ar": "بالكارت."
+    }
+  ]
+}
