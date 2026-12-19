@@ -1,0 +1,168 @@
+{
+  "slug": "ein-tag-im-park",
+  "title_de": "Ein Tag im Park",
+  "title_ar": "قصة يوم في الحديقة",
+  "date": "2026-12-19",
+  "level": "A1",
+  "pdf": "pdfs/قصة يوم في الحديقة.pdf",
+  "paragraphs": [
+    "Am Samstag ist das Wetter schön. Die Sonne scheint und es ist warm. Omar und seine Schwester Nour gehen in den Park.",
+    "Sie nehmen eine Decke, Brot, Käse und zwei Flaschen Saft mit. Im Park sind viele Menschen. Die Kinder spielen mit einem Ball.",
+    "Omar und Nour sitzen auf der Decke und essen. Dann kommt ein kleiner Hund. Er möchte das Brot. Nour lacht und gibt ihm ein Stück Brot.",
+    "Am Nachmittag fahren sie mit dem Fahrrad nach Hause. Nour sagt: „Das war ein schöner Tag!“"
+  ],
+  "vocab": [
+    [
+      "der Samstag",
+      "يوم السبت"
+    ],
+    [
+      "das Wetter",
+      "الجو"
+    ],
+    [
+      "die Sonne",
+      "الشمس"
+    ],
+    [
+      "scheinen",
+      "تشرق / تنور"
+    ],
+    [
+      "warm",
+      "دافي"
+    ],
+    [
+      "der Park",
+      "الحديقة العامة"
+    ],
+    [
+      "die Schwester",
+      "الأخت"
+    ],
+    [
+      "die Decke",
+      "البطانية"
+    ],
+    [
+      "das Brot",
+      "العيش"
+    ],
+    [
+      "der Käse",
+      "الجبنة"
+    ],
+    [
+      "die Flasche",
+      "الزجاجة"
+    ],
+    [
+      "der Saft",
+      "العصير"
+    ],
+    [
+      "der Mensch",
+      "الإنسان"
+    ],
+    [
+      "das Kind",
+      "الطفل"
+    ],
+    [
+      "spielen",
+      "يلعب"
+    ],
+    [
+      "der Ball",
+      "الكورة"
+    ],
+    [
+      "sitzen",
+      "يقعد"
+    ],
+    [
+      "das Stück",
+      "القطعة"
+    ],
+    [
+      "der Nachmittag",
+      "بعد الضهر"
+    ],
+    [
+      "das Fahrrad",
+      "العجلة"
+    ],
+    [
+      "schön",
+      "جميل"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wie ist das Wetter am Samstag?",
+      "ar": "الجو يوم السبت عامل إيه؟",
+      "options": [
+        "Es regnet.",
+        "Es ist warm und die Sonne scheint.",
+        "Es schneit."
+      ],
+      "correct": 1,
+      "meaning_ar": "دافي والشمس بتنور."
+    },
+    {
+      "q": "Mit wem geht Omar in den Park?",
+      "ar": "عمر راح الحديقة مع مين؟",
+      "options": [
+        "Mit seiner Schwester Nour.",
+        "Mit seinem Freund.",
+        "Allein."
+      ],
+      "correct": 0,
+      "meaning_ar": "مع أخته نور."
+    },
+    {
+      "q": "Was nehmen sie mit?",
+      "ar": "خدوا معاهم إيه؟",
+      "options": [
+        "Nur Wasser.",
+        "Einen Kuchen.",
+        "Eine Decke, Brot, Käse und Saft."
+      ],
+      "correct": 2,
+      "meaning_ar": "بطانية وعيش وجبنة وعصير."
+    },
+    {
+      "q": "Was machen die Kinder im Park?",
+      "ar": "الأطفال بيعملوا إيه في الحديقة؟",
+      "options": [
+        "Sie spielen mit einem Ball.",
+        "Sie schlafen.",
+        "Sie lesen."
+      ],
+      "correct": 0,
+      "meaning_ar": "بيلعبوا بالكورة."
+    },
+    {
+      "q": "Was möchte der Hund?",
+      "ar": "الكلب عايز إيه؟",
+      "options": [
+        "Das Brot.",
+        "Den Ball.",
+        "Das Fahrrad."
+      ],
+      "correct": 0,
+      "meaning_ar": "العيش."
+    },
+    {
+      "q": "Wie fahren Omar und Nour nach Hause?",
+      "ar": "عمر ونور رجعوا البيت بإيه؟",
+      "options": [
+        "Mit dem Bus.",
+        "Mit dem Fahrrad.",
+        "Mit dem Auto."
+      ],
+      "correct": 1,
+      "meaning_ar": "بالعجلة."
+    }
+  ]
+}
