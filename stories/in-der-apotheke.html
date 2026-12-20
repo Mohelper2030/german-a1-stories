@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>In der Apotheke | قصصي الألمانية</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../archive.html">← كل القصص</a>
+  <h1 class="title-de">In der Apotheke</h1>
+  <h2 class="title-ar">قصة في الصيدلية</h2>
+  <div class="dateline">المستوى A1 · 2026-12-20 · القصة 11</div>
+
+  <div class="story" lang="de" dir="ltr">
+      <p>Am Montag ist Amir krank. Sein Kopf tut weh und er ist sehr müde. Am Vormittag geht er zum Arzt.</p>
+      <p>Der Arzt sagt: „Du hast eine Erkältung. Nimm diese Tabletten und trink viel Wasser.“ Dann schreibt er ein Rezept.</p>
+      <p>Amir geht in die Apotheke. Eine freundliche Frau gibt ihm die Tabletten. Amir bezahlt und geht nach Hause.</p>
+      <p>Zu Hause nimmt er eine Tablette und trinkt einen heißen Tee. Dann schläft er zwei Stunden. Am Abend ist er schon besser.</p>
+  </div>
+
+  <a class="back words-link" href="#words">اسمع كلمات القصة ومعانيها 🔊</a>
+  <h3 class="section-title">أسئلة القصة</h3>
+  <p>اختار الإجابة. لو غلطت، هتشوف معنى السؤال والإجابة الصح.</p>
+    <div class="q" id="q1" data-c="0" data-prompt="عمير حالته إيه يوم الاثنين؟" data-meaning="هو عيان.">
+      <div class="qde" lang="de">1. Wie geht es Amir am Montag?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Er ist krank.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Er ist sehr glücklich.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Er ist im Urlaub.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q2" data-c="1" data-prompt="إيه اللي بيوجع عمير؟" data-meaning="رأسه.">
+      <div class="qde" lang="de">2. Was tut Amir weh?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Sein Bein.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Sein Kopf.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Sein Bauch.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q3" data-c="0" data-prompt="عمير راح لمين قبل الضهر؟" data-meaning="للدكتور.">
+      <div class="qde" lang="de">3. Zu wem geht Amir am Vormittag?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zum Arzt.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zum Lehrer.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zum Kellner.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q4" data-c="0" data-prompt="عمير عنده إيه؟" data-meaning="برد / زكام.">
+      <div class="qde" lang="de">4. Was hat Amir?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Eine Erkältung.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Ein gebrochenes Bein.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zahnschmerzen.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q5" data-c="1" data-prompt="عمير جاب الأقراص منين؟" data-meaning="من الصيدلية.">
+      <div class="qde" lang="de">5. Wo bekommt Amir die Tabletten?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Im Supermarkt.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">In der Apotheke.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Beim Arzt.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q6" data-c="1" data-prompt="عمير نام قد إيه؟" data-meaning="ساعتين.">
+      <div class="qde" lang="de">6. Wie lange schläft Amir?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Eine Stunde.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zwei Stunden.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Vier Stunden.</button>
+      <div class="fb" role="status"></div>
+    </div>
+  <h3 class="section-title" id="words">راجع الكلمات</h3>
+  <p>اضغط على الكلمة عشان تسمع نطقها بالألماني وتشوف معناها بالعربي.</p>
+  <audio id="word-audio" preload="none"></audio>
+  <p id="audio-status" role="status" hidden></p>
+  <div class="vocab">
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/e9fad91e056146462860e0f7.mp3"><bdi lang="de">der Montag</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يوم الاثنين <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/74aad826795168b5b9e8aa30.mp3"><bdi lang="de">krank</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">عيان <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/55c21d286bb718c7c1fb36bc.mp3"><bdi lang="de">der Kopf</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الرأس <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/dd6e319d19ab0b351de588f1.mp3"><bdi lang="de">weh tun</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يوجع <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/ac61d90a0c446f051aacde66.mp3"><bdi lang="de">müde</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">متعب <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/e48576f1c429abaed70085d9.mp3"><bdi lang="de">der Arzt</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الدكتور <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/3cca958cff36eb9d18abb544.mp3"><bdi lang="de">die Erkältung</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">البرد / الزكام <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/a5ebf68a119283396c577506.mp3"><bdi lang="de">die Tablette</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">القرص <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/2343898254e2c3e94654f5f6.mp3"><bdi lang="de">das Rezept</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الروشتة <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/fcab8cc57bb79cfe75650f57.mp3"><bdi lang="de">die Apotheke</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الصيدلية <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/b873d64c3c79c0ddb25a97e3.mp3"><bdi lang="de">freundlich</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">ودود <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/754a8d8dbb472c67b189c07b.mp3"><bdi lang="de">die Frau</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الست <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/d2cdaa1b90f9b47d2674ee00.mp3"><bdi lang="de">bezahlen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يدفع <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/9c084b90beabd92da81c4d8c.mp3"><bdi lang="de">das Wasser</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">المية <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/9eb0a95a3ccdb9fd09ff55c8.mp3"><bdi lang="de">der Tee</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الشاي <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/ae86f6645fac09d62435b962.mp3"><bdi lang="de">schlafen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">ينام <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/d4242bc1f1adae4332c8dceb.mp3"><bdi lang="de">die Stunde</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الساعة (مدة) <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/e45699f63faad78231b9f029.mp3"><bdi lang="de">besser</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">أحسن <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/dd1adb1aa17e77f44af766ea.mp3"><bdi lang="de">der Vormittag</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">قبل الضهر <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/6fee47836c264e5bc0157f21.mp3"><bdi lang="de">der Abend</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">بالليل <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+  </div>
+
+<a class="pdf-link" href="../pdfs/%D9%82%D8%B5%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9.pdf" download>تحميل القصة PDF</a>
+
+  <footer>قصص قصيرة بمستوى A1 | كل يوم قصة جديدة</footer>
+</div>
+<script>
+function hearWord(control){
+  const player = document.getElementById('word-audio');
+  const status = document.getElementById('audio-status');
+  status.hidden = true;
+  player.pause();
+  player.src = control.dataset.audio;
+  player.play().catch(error => {
+    if (error.name === 'AbortError') return;
+    status.hidden = false;
+    status.textContent = 'الصوت ما اشتغلش. جرّب تضغط على الكلمة تاني.';
+  });
+}
+function pick(btn){
+  var box = btn.closest('.q');
+  if(box.dataset.done) return;
+  box.dataset.done = '1';
+  var correct = Number(box.dataset.c);
+  var btns = Array.from(box.querySelectorAll('.opt'));
+  var right = btn === btns[correct];
+  btns[correct].classList.add('correct');
+  if (!right) btn.classList.add('wrong');
+  var fb = box.querySelector('.fb');
+  fb.className = right ? 'fb ok' : 'fb no';
+  if (right) {
+    fb.textContent = 'إجابة صحيحة ✓';
+  } else {
+    var answer = document.createElement('bdi');
+    answer.lang = 'de';
+    answer.textContent = btns[correct].textContent;
+    fb.append('الإجابة الصحيحة: ', answer, '. معنى الإجابة: ' + box.dataset.meaning + '. معنى السؤال: ' + box.dataset.prompt);
+  }
+
+}
+</script>
+</body>
+</html>

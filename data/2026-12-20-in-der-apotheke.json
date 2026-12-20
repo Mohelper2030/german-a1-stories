@@ -1,0 +1,164 @@
+{
+  "slug": "in-der-apotheke",
+  "title_de": "In der Apotheke",
+  "title_ar": "قصة في الصيدلية",
+  "date": "2026-12-20",
+  "level": "A1",
+  "pdf": "pdfs/قصة في الصيدلية.pdf",
+  "paragraphs": [
+    "Am Montag ist Amir krank. Sein Kopf tut weh und er ist sehr müde. Am Vormittag geht er zum Arzt.",
+    "Der Arzt sagt: „Du hast eine Erkältung. Nimm diese Tabletten und trink viel Wasser.“ Dann schreibt er ein Rezept.",
+    "Amir geht in die Apotheke. Eine freundliche Frau gibt ihm die Tabletten. Amir bezahlt und geht nach Hause.",
+    "Zu Hause nimmt er eine Tablette und trinkt einen heißen Tee. Dann schläft er zwei Stunden. Am Abend ist er schon besser."
+  ],
+  "vocab": [
+    [
+      "der Montag",
+      "يوم الاثنين"
+    ],
+    [
+      "krank",
+      "عيان"
+    ],
+    [
+      "der Kopf",
+      "الرأس"
+    ],
+    [
+      "weh tun",
+      "يوجع"
+    ],
+    [
+      "müde",
+      "متعب"
+    ],
+    [
+      "der Arzt",
+      "الدكتور"
+    ],
+    [
+      "die Erkältung",
+      "البرد / الزكام"
+    ],
+    [
+      "die Tablette",
+      "القرص"
+    ],
+    [
+      "das Rezept",
+      "الروشتة"
+    ],
+    [
+      "die Apotheke",
+      "الصيدلية"
+    ],
+    [
+      "freundlich",
+      "ودود"
+    ],
+    [
+      "die Frau",
+      "الست"
+    ],
+    [
+      "bezahlen",
+      "يدفع"
+    ],
+    [
+      "das Wasser",
+      "المية"
+    ],
+    [
+      "der Tee",
+      "الشاي"
+    ],
+    [
+      "schlafen",
+      "ينام"
+    ],
+    [
+      "die Stunde",
+      "الساعة (مدة)"
+    ],
+    [
+      "besser",
+      "أحسن"
+    ],
+    [
+      "der Vormittag",
+      "قبل الضهر"
+    ],
+    [
+      "der Abend",
+      "بالليل"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wie geht es Amir am Montag?",
+      "ar": "عمير حالته إيه يوم الاثنين؟",
+      "options": [
+        "Er ist krank.",
+        "Er ist sehr glücklich.",
+        "Er ist im Urlaub."
+      ],
+      "correct": 0,
+      "meaning_ar": "هو عيان."
+    },
+    {
+      "q": "Was tut Amir weh?",
+      "ar": "إيه اللي بيوجع عمير؟",
+      "options": [
+        "Sein Bein.",
+        "Sein Kopf.",
+        "Sein Bauch."
+      ],
+      "correct": 1,
+      "meaning_ar": "رأسه."
+    },
+    {
+      "q": "Zu wem geht Amir am Vormittag?",
+      "ar": "عمير راح لمين قبل الضهر؟",
+      "options": [
+        "Zum Arzt.",
+        "Zum Lehrer.",
+        "Zum Kellner."
+      ],
+      "correct": 0,
+      "meaning_ar": "للدكتور."
+    },
+    {
+      "q": "Was hat Amir?",
+      "ar": "عمير عنده إيه؟",
+      "options": [
+        "Eine Erkältung.",
+        "Ein gebrochenes Bein.",
+        "Zahnschmerzen."
+      ],
+      "correct": 0,
+      "meaning_ar": "برد / زكام."
+    },
+    {
+      "q": "Wo bekommt Amir die Tabletten?",
+      "ar": "عمير جاب الأقراص منين؟",
+      "options": [
+        "Im Supermarkt.",
+        "In der Apotheke.",
+        "Beim Arzt."
+      ],
+      "correct": 1,
+      "meaning_ar": "من الصيدلية."
+    },
+    {
+      "q": "Wie lange schläft Amir?",
+      "ar": "عمير نام قد إيه؟",
+      "options": [
+        "Eine Stunde.",
+        "Zwei Stunden.",
+        "Vier Stunden."
+      ],
+      "correct": 1,
+      "meaning_ar": "ساعتين."
+    }
+  ]
+}
