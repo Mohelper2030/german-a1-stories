@@ -1,0 +1,172 @@
+{
+  "slug": "das-gespraech-im-krankenhaus",
+  "title_de": "Das Gespräch im Krankenhaus",
+  "title_ar": "قصة مقابلة الشغل",
+  "date": "2026-12-21",
+  "level": "A1",
+  "pdf": "pdfs/قصة مقابلة الشغل.pdf",
+  "paragraphs": [
+    "Heute ist ein wichtiger Tag für Yara. Sie hat ein Gespräch in einem Krankenhaus. Sie möchte dort als Krankenschwester arbeiten.",
+    "Am Morgen steht sie früh auf. Sie frühstückt und zieht eine weiße Bluse an. Um acht Uhr fährt sie mit dem Bus in die Stadt.",
+    "Die Frau im Büro ist nett. Sie fragt: „Wo haben Sie gearbeitet?“ Yara antwortet ruhig. Das Gespräch dauert dreißig Minuten.",
+    "Am Abend ruft die Frau an. Sie sagt: „Sie können am Montag anfangen!“ Yara ist sehr glücklich und ruft sofort ihre Mutter an."
+  ],
+  "vocab": [
+    [
+      "wichtig",
+      "مهم"
+    ],
+    [
+      "der Tag",
+      "اليوم"
+    ],
+    [
+      "das Gespräch",
+      "المقابلة / الكلام"
+    ],
+    [
+      "das Krankenhaus",
+      "المستشفى"
+    ],
+    [
+      "die Krankenschwester",
+      "الممرضة"
+    ],
+    [
+      "arbeiten",
+      "يشتغل"
+    ],
+    [
+      "früh",
+      "بدري"
+    ],
+    [
+      "aufstehen",
+      "يقوم من النوم"
+    ],
+    [
+      "frühstücken",
+      "يفطر"
+    ],
+    [
+      "die Bluse",
+      "البلوزة"
+    ],
+    [
+      "anziehen",
+      "يلبس"
+    ],
+    [
+      "die Stadt",
+      "البلد / المدينة"
+    ],
+    [
+      "das Büro",
+      "المكتب"
+    ],
+    [
+      "nett",
+      "لطيف"
+    ],
+    [
+      "fragen",
+      "يسأل"
+    ],
+    [
+      "antworten",
+      "يرد"
+    ],
+    [
+      "ruhig",
+      "هادي"
+    ],
+    [
+      "dauern",
+      "يستغرق وقت"
+    ],
+    [
+      "anfangen",
+      "يبدأ"
+    ],
+    [
+      "glücklich",
+      "مبسوط"
+    ],
+    [
+      "die Mutter",
+      "الأم"
+    ],
+    [
+      "der Abend",
+      "بالليل"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Was für ein Gespräch hat Yara?",
+      "ar": "يارة عندها مقابلة إيه؟",
+      "options": [
+        "Ein Gespräch in einem Krankenhaus.",
+        "Ein Gespräch in einer Schule.",
+        "Ein Gespräch im Restaurant."
+      ],
+      "correct": 0,
+      "meaning_ar": "مقابلة في مستشفى."
+    },
+    {
+      "q": "Was möchte Yara werden?",
+      "ar": "يارة عايزة تشتغل إيه؟",
+      "options": [
+        "Lehrerin.",
+        "Krankenschwester.",
+        "Kellnerin."
+      ],
+      "correct": 1,
+      "meaning_ar": "ممرضة."
+    },
+    {
+      "q": "Wann steht Yara auf?",
+      "ar": "يارة بتقوم من النوم إمتى؟",
+      "options": [
+        "Am Morgen früh.",
+        "Am Abend.",
+        "Um zwölf Uhr."
+      ],
+      "correct": 0,
+      "meaning_ar": "الصبح بدري."
+    },
+    {
+      "q": "Wie fährt Yara in die Stadt?",
+      "ar": "يارة راحت البلد بإيه؟",
+      "options": [
+        "Mit dem Zug.",
+        "Mit dem Auto.",
+        "Mit dem Bus."
+      ],
+      "correct": 2,
+      "meaning_ar": "بالباص."
+    },
+    {
+      "q": "Wie lange dauert das Gespräch?",
+      "ar": "المقابلة استغرقت قد إيه؟",
+      "options": [
+        "Dreißig Minuten.",
+        "Zwei Stunden.",
+        "Zehn Minuten."
+      ],
+      "correct": 0,
+      "meaning_ar": "تلاتين دقيقة."
+    },
+    {
+      "q": "Wann kann Yara anfangen?",
+      "ar": "يارة تقدر تبدأ إمتى؟",
+      "options": [
+        "Am Freitag.",
+        "Am Montag.",
+        "Morgen."
+      ],
+      "correct": 1,
+      "meaning_ar": "يوم الاثنين."
+    }
+  ]
+}
