@@ -1,0 +1,176 @@
+{
+  "slug": "der-erste-flug",
+  "title_de": "Der erste Flug",
+  "title_ar": "قصة أول طيران",
+  "date": "2026-12-22",
+  "level": "A1",
+  "pdf": "pdfs/قصة أول طيران.pdf",
+  "paragraphs": [
+    "Morgen fliegt Nadia zum ersten Mal. Sie fährt um sechs Uhr zum Flughafen. Ihr Koffer ist groß und schwer.",
+    "Am Schalter zeigt sie ihren Pass. Die Frau gibt ihr die Bordkarte. Dann wartet Nadia eine Stunde und trinkt einen Kaffee.",
+    "Um neun Uhr steigt sie ins Flugzeug. Sie sitzt am Fenster. Als das Flugzeug fliegt, sieht sie die Häuser und den Fluss von oben. Alles ist sehr klein.",
+    "Nach drei Stunden landet das Flugzeug. Nadia ist in Deutschland. Ihre Tante wartet am Ausgang. Nadia sagt: „Endlich da!“"
+  ],
+  "vocab": [
+    [
+      "fliegen",
+      "يطير"
+    ],
+    [
+      "zum ersten Mal",
+      "لأول مرة"
+    ],
+    [
+      "der Flughafen",
+      "المطار"
+    ],
+    [
+      "der Koffer",
+      "الشنطة (السفر)"
+    ],
+    [
+      "groß",
+      "كبير"
+    ],
+    [
+      "schwer",
+      "تقيل"
+    ],
+    [
+      "der Schalter",
+      "الشباك"
+    ],
+    [
+      "der Pass",
+      "الباسبور"
+    ],
+    [
+      "die Bordkarte",
+      "كارت الصعود"
+    ],
+    [
+      "warten",
+      "يستنى"
+    ],
+    [
+      "der Kaffee",
+      "القهوة"
+    ],
+    [
+      "steigen",
+      "يركب / يصعد"
+    ],
+    [
+      "das Flugzeug",
+      "الطيارة"
+    ],
+    [
+      "das Fenster",
+      "الشباك"
+    ],
+    [
+      "von oben",
+      "من فوق"
+    ],
+    [
+      "das Haus",
+      "البيت"
+    ],
+    [
+      "der Fluss",
+      "النهر"
+    ],
+    [
+      "klein",
+      "صغير"
+    ],
+    [
+      "landen",
+      "تهبط"
+    ],
+    [
+      "der Ausgang",
+      "الخروج"
+    ],
+    [
+      "die Tante",
+      "الخالة"
+    ],
+    [
+      "endlich",
+      "أخيرًا"
+    ],
+    [
+      "die Stunde",
+      "الساعة (مدة)"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wohin fährt Nadia um sechs Uhr?",
+      "ar": "نادية رايحة فين الساعة ستة؟",
+      "options": [
+        "Zum Flughafen.",
+        "Zum Bahnhof.",
+        "Zum Krankenhaus."
+      ],
+      "correct": 0,
+      "meaning_ar": "المطار."
+    },
+    {
+      "q": "Was zeigt Nadia am Schalter?",
+      "ar": "نادية بتورّي إيه في الشباك؟",
+      "options": [
+        "Ihren Pass.",
+        "Ihre Fahrkarte.",
+        "Ihr Handy."
+      ],
+      "correct": 0,
+      "meaning_ar": "الباسبور بتاعها."
+    },
+    {
+      "q": "Wie lange wartet Nadia?",
+      "ar": "نادية استنت قد إيه؟",
+      "options": [
+        "Eine Stunde.",
+        "Drei Stunden.",
+        "Zehn Minuten."
+      ],
+      "correct": 0,
+      "meaning_ar": "ساعة."
+    },
+    {
+      "q": "Wo sitzt Nadia im Flugzeug?",
+      "ar": "نادية قاعدة فين في الطيارة؟",
+      "options": [
+        "Am Fenster.",
+        "Am Gang.",
+        "Neben dem Pilot."
+      ],
+      "correct": 0,
+      "meaning_ar": "عند الشباك."
+    },
+    {
+      "q": "Was sieht Nadia von oben?",
+      "ar": "نادية شافت إيه من فوق؟",
+      "options": [
+        "Nur Wolken.",
+        "Häuser und einen Fluss.",
+        "Das Meer."
+      ],
+      "correct": 1,
+      "meaning_ar": "بيوت ونهر."
+    },
+    {
+      "q": "Wer wartet am Ausgang?",
+      "ar": "مين مستني عند الخروج؟",
+      "options": [
+        "Ihre Mutter.",
+        "Ihre Tante.",
+        "Ihr Bruder."
+      ],
+      "correct": 1,
+      "meaning_ar": "خالتها."
+    }
+  ]
+}
