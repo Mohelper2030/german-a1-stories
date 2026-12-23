@@ -1,0 +1,172 @@
+{
+  "slug": "die-fahrstunde",
+  "title_de": "Die Fahrstunde",
+  "title_ar": "قصة درس السواقة",
+  "date": "2026-12-23",
+  "level": "A1",
+  "pdf": "pdfs/قصة درس السواقة.pdf",
+  "paragraphs": [
+    "Omar macht heute eine Fahrstunde. Er möchte den Führerschein machen. Um zehn Uhr kommt der Lehrer mit dem Auto.",
+    "Omar sitzt am Steuer. Er ist ein bisschen nervös. Der Lehrer sagt: „Fahr langsam und schau nach links und rechts!“",
+    "Sie fahren durch die Stadt. An der Ampel ist es rot. Omar bremst und wartet. Dann kommt eine enge Straße. Omar fährt sehr gut.",
+    "Nach einer Stunde sagt der Lehrer: „Das war super!“ Omar ist glücklich. Nächste Woche hat er die Prüfung."
+  ],
+  "vocab": [
+    [
+      "die Fahrstunde",
+      "درس السواقة"
+    ],
+    [
+      "der Führerschein",
+      "الرخصة"
+    ],
+    [
+      "der Lehrer",
+      "المدرس"
+    ],
+    [
+      "das Auto",
+      "العربية"
+    ],
+    [
+      "das Steuer",
+      "الدركسيون"
+    ],
+    [
+      "nervös",
+      "متوتر"
+    ],
+    [
+      "ein bisschen",
+      "شوية"
+    ],
+    [
+      "langsam",
+      "ببطء"
+    ],
+    [
+      "fahren",
+      "يسوق"
+    ],
+    [
+      "die Stadt",
+      "المدينة"
+    ],
+    [
+      "die Ampel",
+      "إشارة المرور"
+    ],
+    [
+      "rot",
+      "أحمر"
+    ],
+    [
+      "bremsen",
+      "يفرمل"
+    ],
+    [
+      "warten",
+      "يستنى"
+    ],
+    [
+      "eng",
+      "ضيق"
+    ],
+    [
+      "die Straße",
+      "الشارع"
+    ],
+    [
+      "links",
+      "شمال"
+    ],
+    [
+      "rechts",
+      "يمين"
+    ],
+    [
+      "super",
+      "ممتاز"
+    ],
+    [
+      "nächste Woche",
+      "الأسبوع الجاي"
+    ],
+    [
+      "die Prüfung",
+      "الامتحان"
+    ],
+    [
+      "glücklich",
+      "مبسوط"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Was möchte Omar machen?",
+      "ar": "عمر عايز يعمل إيه؟",
+      "options": [
+        "Den Führerschein.",
+        "Einen Kuchen.",
+        "Eine Reise."
+      ],
+      "correct": 0,
+      "meaning_ar": "الرخصة."
+    },
+    {
+      "q": "Wann kommt der Lehrer?",
+      "ar": "المدرس بيجي إمتى؟",
+      "options": [
+        "Um acht Uhr.",
+        "Um zehn Uhr.",
+        "Um zwölf Uhr."
+      ],
+      "correct": 1,
+      "meaning_ar": "الساعة عشرة."
+    },
+    {
+      "q": "Wie ist Omar am Anfang?",
+      "ar": "عمر في الأول حاسس بإيه؟",
+      "options": [
+        "Ein bisschen nervös.",
+        "Sehr müde.",
+        "Böse."
+      ],
+      "correct": 0,
+      "meaning_ar": "متوتر شوية."
+    },
+    {
+      "q": "Welche Farbe hat die Ampel?",
+      "ar": "إشارة المرور لونها إيه؟",
+      "options": [
+        "Grün.",
+        "Gelb.",
+        "Rot."
+      ],
+      "correct": 2,
+      "meaning_ar": "أحمر."
+    },
+    {
+      "q": "Was macht Omar an der Ampel?",
+      "ar": "عمر بيعمل إيه عند الإشارة؟",
+      "options": [
+        "Er bremst und wartet.",
+        "Er fährt schnell.",
+        "Er ruft an."
+      ],
+      "correct": 0,
+      "meaning_ar": "بيفرمل ويستنى."
+    },
+    {
+      "q": "Wann hat Omar die Prüfung?",
+      "ar": "عمر عنده الامتحان إمتى؟",
+      "options": [
+        "Heute.",
+        "Morgen.",
+        "Nächste Woche."
+      ],
+      "correct": 2,
+      "meaning_ar": "الأسبوع الجاي."
+    }
+  ]
+}
