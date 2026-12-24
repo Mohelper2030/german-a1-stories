@@ -1,0 +1,168 @@
+{
+  "slug": "die-kaputte-waschmaschine",
+  "title_de": "Die kaputte Waschmaschine",
+  "title_ar": "قصة الغسالة المعطلة",
+  "date": "2026-12-24",
+  "level": "A1",
+  "pdf": "pdfs/قصة الغسالة المعطلة.pdf",
+  "paragraphs": [
+    "Am Samstag ist die Waschmaschine von Familie Hassan kaputt. Sie macht ein lautes Geräusch und dann geht sie aus.",
+    "Der Vater ruft einen Handwerker an. Der Mann sagt: „Ich komme am Montag um neun Uhr.“",
+    "Bis Montag wäscht die Mutter die Kleidung mit der Hand. Das dauert lange und ist anstrengend.",
+    "Am Montag kommt der Handwerker. Er trinkt einen Kaffee und öffnet die Maschine. Nach einer Stunde ist sie wieder fertig. Die Reparatur kostet achtzig Euro."
+  ],
+  "vocab": [
+    [
+      "die Waschmaschine",
+      "الغسالة"
+    ],
+    [
+      "kaputt",
+      "بايظ"
+    ],
+    [
+      "laut",
+      "عالي (صوت)"
+    ],
+    [
+      "das Geräusch",
+      "الصوت"
+    ],
+    [
+      "ausgehen",
+      "يقف / ينطفي"
+    ],
+    [
+      "die Familie",
+      "العيلة"
+    ],
+    [
+      "der Vater",
+      "الأب"
+    ],
+    [
+      "der Handwerker",
+      "الصنايعي"
+    ],
+    [
+      "die Mutter",
+      "الأم"
+    ],
+    [
+      "die Kleidung",
+      "الهدوم"
+    ],
+    [
+      "mit der Hand",
+      "بالإيد"
+    ],
+    [
+      "dauern",
+      "يستغرق وقت"
+    ],
+    [
+      "anstrengend",
+      "مرهق"
+    ],
+    [
+      "öffnen",
+      "يفتح"
+    ],
+    [
+      "die Maschine",
+      "الماكينة"
+    ],
+    [
+      "fertig",
+      "جاهز / خلص"
+    ],
+    [
+      "die Reparatur",
+      "التصليح"
+    ],
+    [
+      "kosten",
+      "يكلف"
+    ],
+    [
+      "der Euro",
+      "اليورو"
+    ],
+    [
+      "der Samstag",
+      "يوم السبت"
+    ],
+    [
+      "der Montag",
+      "يوم الاثنين"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Was ist am Samstag kaputt?",
+      "ar": "إيه اللي باظ يوم السبت؟",
+      "options": [
+        "Die Waschmaschine.",
+        "Das Auto.",
+        "Der Fernseher."
+      ],
+      "correct": 0,
+      "meaning_ar": "الغسالة."
+    },
+    {
+      "q": "Was macht die Waschmaschine?",
+      "ar": "الغسالة بتعمل إيه؟",
+      "options": [
+        "Ein lautes Geräusch.",
+        "Musik.",
+        "Nichts."
+      ],
+      "correct": 0,
+      "meaning_ar": "صوت عالي."
+    },
+    {
+      "q": "Wen ruft der Vater an?",
+      "ar": "الأب بيكلم مين؟",
+      "options": [
+        "Einen Handwerker.",
+        "Einen Arzt.",
+        "Einen Lehrer."
+      ],
+      "correct": 0,
+      "meaning_ar": "صنايعي."
+    },
+    {
+      "q": "Wann kommt der Handwerker?",
+      "ar": "الصنايعي بيجي إمتى؟",
+      "options": [
+        "Am Samstag.",
+        "Am Montag um neun Uhr.",
+        "Am Sonntag."
+      ],
+      "correct": 1,
+      "meaning_ar": "يوم الاثنين الساعة تسعة."
+    },
+    {
+      "q": "Wie wäscht die Mutter bis Montag?",
+      "ar": "الأم بتغسل إزاي لحد الاثنين؟",
+      "options": [
+        "Mit der Hand.",
+        "Im Supermarkt.",
+        "Bei der Nachbarin."
+      ],
+      "correct": 0,
+      "meaning_ar": "بالإيد."
+    },
+    {
+      "q": "Wie viel kostet die Reparatur?",
+      "ar": "التصليح بيكلف كام؟",
+      "options": [
+        "Achtzig Euro.",
+        "Achtzehn Euro.",
+        "Acht Euro."
+      ],
+      "correct": 0,
+      "meaning_ar": "تمانين يورو."
+    }
+  ]
+}
