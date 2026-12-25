@@ -1,0 +1,179 @@
+{
+  "slug": "ueberraschungsbesuch",
+  "title_de": "Überraschungsbesuch",
+  "title_ar": "قصة زيارة مفاجئة",
+  "date": "2026-12-25",
+  "level": "A1",
+  "pdf": "pdfs/قصة زيارة مفاجئة.pdf",
+  "paragraphs": [
+    "Am Abend klingelt das Telefon. Tante Mona sagt: „Wir kommen heute zu Besuch!“ In einer Stunde ist die ganze Familie da.",
+    "Sara schaut in den Kühlschrank. Es gibt nur Tomaten, Eier, Käse und ein bisschen Brot.",
+    "Sie macht schnell einen Salat und eine Suppe. Ihr Mann geht in den Supermarkt und kauft Brot und Saft.",
+    "Als die Gäste kommen, ist der Tisch fertig. Alle essen und lachen. Tante Mona sagt: „Das Essen war sehr lecker!“"
+  ],
+  "vocab": [
+    [
+      "der Besuch",
+      "الزيارة"
+    ],
+    [
+      "klingeln",
+      "يرن"
+    ],
+    [
+      "das Telefon",
+      "التليفون"
+    ],
+    [
+      "die Tante",
+      "الخالة"
+    ],
+    [
+      "die Familie",
+      "العيلة"
+    ],
+    [
+      "die Stunde",
+      "الساعة (مدة)"
+    ],
+    [
+      "der Kühlschrank",
+      "التلاجة"
+    ],
+    [
+      "die Tomate",
+      "الطماطم"
+    ],
+    [
+      "das Ei",
+      "البيضة"
+    ],
+    [
+      "der Käse",
+      "الجبنة"
+    ],
+    [
+      "das Brot",
+      "العيش"
+    ],
+    [
+      "der Salat",
+      "السلطة"
+    ],
+    [
+      "die Suppe",
+      "الشوربة"
+    ],
+    [
+      "schnell",
+      "بسرعة"
+    ],
+    [
+      "der Mann",
+      "الزوج"
+    ],
+    [
+      "der Supermarkt",
+      "السوبر ماركت"
+    ],
+    [
+      "kaufen",
+      "يشتري"
+    ],
+    [
+      "der Saft",
+      "العصير"
+    ],
+    [
+      "der Gast",
+      "الضيف"
+    ],
+    [
+      "der Tisch",
+      "الترابيزة"
+    ],
+    [
+      "lecker",
+      "لذيذ"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wer ruft am Abend an?",
+      "ar": "مين كلم في التليفون بالليل؟",
+      "options": [
+        "Der Arzt.",
+        "Tante Mona.",
+        "Die Nachbarin."
+      ],
+      "correct": 1,
+      "meaning_ar": "الخالة منى."
+    },
+    {
+      "q": "Wann kommt die Familie?",
+      "ar": "العيلة بتجي إمتى؟",
+      "options": [
+        "In einer Stunde.",
+        "Morgen.",
+        "In einer Woche."
+      ],
+      "correct": 0,
+      "meaning_ar": "بعد ساعة."
+    },
+    {
+      "q": "Was gibt es im Kühlschrank?",
+      "ar": "إيه اللي في التلاجة؟",
+      "options": [
+        "Fisch und Reis.",
+        "Nichts.",
+        "Nur Tomaten, Eier, Käse und Brot."
+      ],
+      "correct": 2,
+      "meaning_ar": "طماطم وبيض وجبنة وعيش بس."
+    },
+    {
+      "q": "Was macht Sara schnell?",
+      "ar": "سارة عملت إيه بسرعة؟",
+      "options": [
+        "Einen Kuchen.",
+        "Einen Salat und eine Suppe.",
+        "Eine Pizza."
+      ],
+      "correct": 1,
+      "meaning_ar": "سلطة وشوربة."
+    },
+    {
+      "q": "Was kauft der Mann im Supermarkt?",
+      "ar": "الزوج اشترى إيه من السوبر ماركت؟",
+      "options": [
+        "Brot und Saft.",
+        "Fleisch und Reis.",
+        "Kaffee und Tee."
+      ],
+      "correct": 0,
+      "meaning_ar": "عيش وعصير."
+    },
+    {
+      "q": "Was sagt Tante Mona?",
+      "ar": "الخالة منى قالت إيه؟",
+      "options": [
+        "„Das Essen ist kalt.“",
+        "„Ich habe keinen Hunger.“",
+        "„Das Essen war sehr lecker!“"
+      ],
+      "correct": 2,
+      "meaning_ar": "«الأكل كان لذيذ جدًا!»"
+    },
+    {
+      "q": "Wie viele Personen kommen zu Besuch?",
+      "ar": "كام واحد جه في الزيارة؟",
+      "options": [
+        "Nur Tante Mona.",
+        "Die ganze Familie.",
+        "Zwei Freunde."
+      ],
+      "correct": 1,
+      "meaning_ar": "العيلة كلها."
+    }
+  ]
+}
