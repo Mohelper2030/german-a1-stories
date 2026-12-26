@@ -1,0 +1,176 @@
+{
+  "slug": "das-fussballspiel",
+  "title_de": "Das Fußballspiel",
+  "title_ar": "قصة مباراة الكورة",
+  "date": "2026-12-26",
+  "level": "A1",
+  "pdf": "pdfs/قصة مباراة الكورة.pdf",
+  "paragraphs": [
+    "Am Sonntag hat Karim ein Fußballspiel. Sein Team spielt gegen eine Mannschaft aus dem Nachbarort.",
+    "Um drei Uhr beginnt das Spiel. Es regnet ein bisschen, aber viele Leute kommen auf den Platz.",
+    "In der ersten Halbzeit schießt Karim ein Tor. Sein Trainer ruft: „Super, Karim!“",
+    "In der zweiten Halbzeit ist der Gegner stark. Er schießt zwei Tore. Am Ende verliert Karims Team zwei zu eins.",
+    "Aber alle sagen: „Das war ein gutes Spiel.“ Karim ist müde, aber zufrieden."
+  ],
+  "vocab": [
+    [
+      "das Fußballspiel",
+      "مباراة الكورة"
+    ],
+    [
+      "das Team",
+      "الفريق"
+    ],
+    [
+      "die Mannschaft",
+      "الفريق"
+    ],
+    [
+      "der Ort",
+      "المكان / البلد"
+    ],
+    [
+      "der Nachbarort",
+      "البلد اللي جنبنا"
+    ],
+    [
+      "beginnen",
+      "يبدأ"
+    ],
+    [
+      "regnen",
+      "تنزل مطر"
+    ],
+    [
+      "der Platz",
+      "الملعب"
+    ],
+    [
+      "die Halbzeit",
+      "الشوط"
+    ],
+    [
+      "schießen",
+      "يشوط / يسجل"
+    ],
+    [
+      "das Tor",
+      "الجون"
+    ],
+    [
+      "der Trainer",
+      "المدرب"
+    ],
+    [
+      "der Gegner",
+      "الخصم"
+    ],
+    [
+      "stark",
+      "قوي"
+    ],
+    [
+      "verlieren",
+      "يخسر"
+    ],
+    [
+      "gewinnen",
+      "يكسب"
+    ],
+    [
+      "das Ende",
+      "النهاية"
+    ],
+    [
+      "müde",
+      "متعب"
+    ],
+    [
+      "zufrieden",
+      "راضي"
+    ],
+    [
+      "der Sonntag",
+      "يوم الحد"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Was macht Karim am Sonntag?",
+      "ar": "كريم بيعمل إيه يوم الحد؟",
+      "options": [
+        "Er arbeitet.",
+        "Er hat ein Fußballspiel.",
+        "Er fährt ans Meer."
+      ],
+      "correct": 1,
+      "meaning_ar": "عنده مباراة كورة."
+    },
+    {
+      "q": "Wann beginnt das Spiel?",
+      "ar": "المباراة بتبدأ الساعة كام؟",
+      "options": [
+        "Um drei Uhr.",
+        "Um fünf Uhr.",
+        "Um zehn Uhr."
+      ],
+      "correct": 0,
+      "meaning_ar": "الساعة تلاتة."
+    },
+    {
+      "q": "Wie ist das Wetter?",
+      "ar": "الجو عامل إيه؟",
+      "options": [
+        "Es schneit.",
+        "Die Sonne scheint.",
+        "Es regnet ein bisschen."
+      ],
+      "correct": 2,
+      "meaning_ar": "بتنزل مطر شوية."
+    },
+    {
+      "q": "Was macht Karim in der ersten Halbzeit?",
+      "ar": "كريم عمل إيه في الشوط الأول؟",
+      "options": [
+        "Er schießt ein Tor.",
+        "Er geht nach Hause.",
+        "Er sitzt auf der Bank."
+      ],
+      "correct": 0,
+      "meaning_ar": "سجل جون."
+    },
+    {
+      "q": "Wie endet das Spiel?",
+      "ar": "المباراة خلصت إزاي؟",
+      "options": [
+        "Karims Team gewinnt.",
+        "Karims Team verliert zwei zu eins.",
+        "Das Spiel ist gleich."
+      ],
+      "correct": 1,
+      "meaning_ar": "فريق كريم خسر ٢-١."
+    },
+    {
+      "q": "Wie fühlt sich Karim am Ende?",
+      "ar": "كريم حاسس بإيه في الآخر؟",
+      "options": [
+        "Böse.",
+        "Traurig und krank.",
+        "Müde, aber zufrieden."
+      ],
+      "correct": 2,
+      "meaning_ar": "متعب بس راضي."
+    },
+    {
+      "q": "Woher kommt die andere Mannschaft?",
+      "ar": "الفريق التاني منين؟",
+      "options": [
+        "Aus dem Nachbarort.",
+        "Aus Deutschland.",
+        "Aus der Schule."
+      ],
+      "correct": 0,
+      "meaning_ar": "من البلد اللي جنبهم."
+    }
+  ]
+}
