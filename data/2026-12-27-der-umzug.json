@@ -1,0 +1,172 @@
+{
+  "slug": "der-umzug",
+  "title_de": "Der Umzug",
+  "title_ar": "قصة نقل الشقة",
+  "date": "2026-12-27",
+  "level": "A1",
+  "pdf": "pdfs/قصة نقل الشقة.pdf",
+  "paragraphs": [
+    "Familie Weber zieht heute in eine neue Wohnung. Die neue Wohnung ist größer und hat einen Balkon.",
+    "Am Morgen kommt ein großer Lastwagen. Drei Männer tragen die Kisten und die Möbel nach unten.",
+    "Lea hilft auch. Sie trägt die Bücher und die Kleidung in den Lastwagen.",
+    "Am Nachmittag ist der Lastwagen leer. In der neuen Wohnung stellen alle die Möbel in die Zimmer.",
+    "Am Abend essen sie Pizza auf dem Boden, weil der Tisch noch im Auto ist. Alle lachen."
+  ],
+  "vocab": [
+    [
+      "die Wohnung",
+      "الشقة"
+    ],
+    [
+      "der Umzug",
+      "النقل / الانتقال"
+    ],
+    [
+      "umziehen",
+      "ينتقل"
+    ],
+    [
+      "größer",
+      "أكبر"
+    ],
+    [
+      "der Balkon",
+      "البلكونة"
+    ],
+    [
+      "der Lastwagen",
+      "العربية النقل"
+    ],
+    [
+      "die Kiste",
+      "الصندوق / الكرتونة"
+    ],
+    [
+      "die Möbel",
+      "الأثاث"
+    ],
+    [
+      "tragen",
+      "يشيل"
+    ],
+    [
+      "helfen",
+      "يساعد"
+    ],
+    [
+      "unten",
+      "تحت"
+    ],
+    [
+      "leer",
+      "فاضي"
+    ],
+    [
+      "stellen",
+      "يحط"
+    ],
+    [
+      "das Zimmer",
+      "الأوضة"
+    ],
+    [
+      "der Boden",
+      "الأرض"
+    ],
+    [
+      "die Pizza",
+      "البيتزا"
+    ],
+    [
+      "der Tisch",
+      "الترابيزة"
+    ],
+    [
+      "der Schlüssel",
+      "المفتاح"
+    ],
+    [
+      "heute",
+      "النهاردة"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wohin zieht Familie Weber?",
+      "ar": "عيلة فيبر بتنتقل فين؟",
+      "options": [
+        "In eine neue Wohnung.",
+        "In ein Hotel.",
+        "In eine Schule."
+      ],
+      "correct": 0,
+      "meaning_ar": "لشقة جديدة."
+    },
+    {
+      "q": "Wie ist die neue Wohnung?",
+      "ar": "الشقة الجديدة عاملة إزاي؟",
+      "options": [
+        "Klein und dunkel.",
+        "Größer und mit Balkon.",
+        "Sehr alt."
+      ],
+      "correct": 1,
+      "meaning_ar": "أكبر وفيها بلكونة."
+    },
+    {
+      "q": "Was kommt am Morgen?",
+      "ar": "بيجي إيه الصبح؟",
+      "options": [
+        "Ein großer Lastwagen.",
+        "Ein Bus.",
+        "Ein Taxi."
+      ],
+      "correct": 0,
+      "meaning_ar": "عربية نقل كبيرة."
+    },
+    {
+      "q": "Was trägt Lea?",
+      "ar": "ليا بتشيل إيه؟",
+      "options": [
+        "Die Möbel.",
+        "Die Bücher und die Kleidung.",
+        "Den Tisch."
+      ],
+      "correct": 1,
+      "meaning_ar": "الكتب والهدوم."
+    },
+    {
+      "q": "Was machen alle in der neuen Wohnung?",
+      "ar": "كلهم بيعملوا إيه في الشقة الجديدة؟",
+      "options": [
+        "Sie schlafen.",
+        "Sie kochen.",
+        "Sie stellen die Möbel in die Zimmer."
+      ],
+      "correct": 2,
+      "meaning_ar": "بيحطوا الأثاث في الأوض."
+    },
+    {
+      "q": "Warum essen sie auf dem Boden?",
+      "ar": "ليه بياكلوا على الأرض؟",
+      "options": [
+        "Weil der Tisch noch im Auto ist.",
+        "Weil sie kein Essen haben.",
+        "Weil es regnet."
+      ],
+      "correct": 0,
+      "meaning_ar": "لأن الترابيزة لسه في العربية."
+    },
+    {
+      "q": "Wie ist die Stimmung am Abend?",
+      "ar": "الجو بالليل عامل إزاي؟",
+      "options": [
+        "Traurig.",
+        "Alle lachen.",
+        "Niemand spricht."
+      ],
+      "correct": 1,
+      "meaning_ar": "كلهم بيضحكوا."
+    }
+  ]
+}
