@@ -1,0 +1,169 @@
+{
+  "slug": "die-gefundene-tasche",
+  "title_de": "Die gefundene Tasche",
+  "title_ar": "قصة الشنطة اللي لقاها",
+  "date": "2026-12-28",
+  "level": "A1",
+  "pdf": "pdfs/قصة الشنطة اللي لقاها.pdf",
+  "paragraphs": [
+    "Timo geht am Samstag mit seiner Mutter einkaufen. Auf dem Gehweg findet er eine kleine braune Tasche.",
+    "In der Tasche sind ein Ausweis, fünfzig Euro und ein Schlüssel.",
+    "Timo sagt: „Mama, wir müssen den Mann finden!“ Sie gehen zusammen zur Polizei.",
+    "Ein Polizist ruft die Nummer im Ausweis an. Nach zwanzig Minuten kommt ein alter Mann ins Büro.",
+    "Er ist sehr froh und sagt: „Danke, Timo! Du bist ein guter Junge.“ Er gibt Timo zehn Euro.",
+    "Timo kauft sich ein Eis und geht glücklich nach Hause."
+  ],
+  "vocab": [
+    [
+      "einkaufen",
+      "يشتري (تسويق)"
+    ],
+    [
+      "der Gehweg",
+      "الرصيف"
+    ],
+    [
+      "finden",
+      "يلاقي"
+    ],
+    [
+      "die Tasche",
+      "الشنطة"
+    ],
+    [
+      "braun",
+      "بني"
+    ],
+    [
+      "der Ausweis",
+      "البطاقة"
+    ],
+    [
+      "der Schlüssel",
+      "المفتاح"
+    ],
+    [
+      "müssen",
+      "لازم"
+    ],
+    [
+      "die Polizei",
+      "الشرطة"
+    ],
+    [
+      "der Polizist",
+      "الشرطي"
+    ],
+    [
+      "die Nummer",
+      "الرقم"
+    ],
+    [
+      "anrufen",
+      "يتصل"
+    ],
+    [
+      "alt",
+      "عجوز"
+    ],
+    [
+      "froh",
+      "مبسوط"
+    ],
+    [
+      "der Junge",
+      "الولد"
+    ],
+    [
+      "das Eis",
+      "الآيس كريم"
+    ],
+    [
+      "das Geld",
+      "الفلوس"
+    ],
+    [
+      "der Samstag",
+      "يوم السبت"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Was findet Timo auf dem Gehweg?",
+      "ar": "تيمو لاقى إيه على الرصيف؟",
+      "options": [
+        "Ein Handy.",
+        "Ein Fahrrad.",
+        "Eine Tasche."
+      ],
+      "correct": 2,
+      "meaning_ar": "شنطة."
+    },
+    {
+      "q": "Welche Farbe hat die Tasche?",
+      "ar": "لون الشنطة إيه؟",
+      "options": [
+        "Braun.",
+        "Schwarz.",
+        "Blau."
+      ],
+      "correct": 0,
+      "meaning_ar": "بني."
+    },
+    {
+      "q": "Was ist in der Tasche?",
+      "ar": "إيه اللي في الشنطة؟",
+      "options": [
+        "Nur Geld.",
+        "Ein Ausweis, fünfzig Euro und ein Schlüssel.",
+        "Ein Buch und ein Apfel."
+      ],
+      "correct": 1,
+      "meaning_ar": "بطاقة وخمسين يورو ومفتاح."
+    },
+    {
+      "q": "Wohin gehen Timo und seine Mutter?",
+      "ar": "تيمو وأمه راحوا فين؟",
+      "options": [
+        "Nach Hause.",
+        "Zum Arzt.",
+        "Zur Polizei."
+      ],
+      "correct": 2,
+      "meaning_ar": "الشرطة."
+    },
+    {
+      "q": "Wer kommt nach zwanzig Minuten?",
+      "ar": "مين جه بعد عشرين دقيقة؟",
+      "options": [
+        "Ein alter Mann.",
+        "Eine Frau.",
+        "Ein Kind."
+      ],
+      "correct": 0,
+      "meaning_ar": "راجل عجوز."
+    },
+    {
+      "q": "Was gibt der Mann Timo?",
+      "ar": "الراجل إدا تيمو إيه؟",
+      "options": [
+        "Fünfzig Euro.",
+        "Zehn Euro.",
+        "Einen Schlüssel."
+      ],
+      "correct": 1,
+      "meaning_ar": "عشرة يورو."
+    },
+    {
+      "q": "Was macht Timo mit dem Geld?",
+      "ar": "تيمو عمل إيه بالفلوس؟",
+      "options": [
+        "Er kauft ein Buch.",
+        "Er gibt es seiner Mutter.",
+        "Er kauft ein Eis."
+      ],
+      "correct": 2,
+      "meaning_ar": "اشترى آيس كريم."
+    }
+  ]
+}
