@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auf der Post | قصصي الألمانية</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../archive.html">← كل القصص</a>
+  <h1 class="title-de">Auf der Post</h1>
+  <h2 class="title-ar">قصة في مكتب البريد</h2>
+  <div class="dateline">المستوى A1 · 2026-12-29 · القصة 20</div>
+
+  <div class="story" lang="de" dir="ltr">
+      <p>Amir möchte ein Paket nach Deutschland schicken. In dem Paket ist ein Geschenk für seinen Freund Jonas.</p>
+      <p>Er geht zur Post. Am Schalter fragt die Frau: „Was ist in dem Paket?“</p>
+      <p>Amir sagt: „Ein Buch und eine Tasse.“ Die Frau wiegt das Paket. Es wiegt zwei Kilo.</p>
+      <p>Amir schreibt die Adresse auf. Die Frau sagt: „Das kostet zwanzig Euro.“ Amir bezahlt und bekommt einen Schein.</p>
+      <p>Nach zwei Wochen ruft Jonas an: „Danke, das Paket ist da! Die Tasse ist sehr schön.“</p>
+  </div>
+
+  <a class="back words-link" href="#words">اسمع كلمات القصة ومعانيها 🔊</a>
+  <h3 class="section-title">أسئلة القصة</h3>
+  <p>اختار الإجابة. لو غلطت، هتشوف معنى السؤال والإجابة الصح.</p>
+    <div class="q" id="q1" data-c="2" data-prompt="عمير عايز يبعت إيه؟" data-meaning="باكو.">
+      <div class="qde" lang="de">1. Was möchte Amir schicken?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Einen Brief.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Ein Fahrrad.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Ein Paket.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q2" data-c="0" data-prompt="عمير بيبعت الباكو فين؟" data-meaning="لألمانيا.">
+      <div class="qde" lang="de">2. Wohin schickt Amir das Paket?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Nach Deutschland.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Nach Ägypten.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Nach Italien.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q3" data-c="1" data-prompt="الهدية لمين؟" data-meaning="لصاحبه يونس.">
+      <div class="qde" lang="de">3. Für wen ist das Geschenk?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Für seine Mutter.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Für seinen Freund Jonas.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Für die Frau auf der Post.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q4" data-c="2" data-prompt="إيه اللي في الباكو؟" data-meaning="كتاب ومج.">
+      <div class="qde" lang="de">4. Was ist in dem Paket?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Kleidung.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Ein Handy.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Ein Buch und eine Tasse.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q5" data-c="0" data-prompt="الباكو وزنه قد إيه؟" data-meaning="اتنين كيلو.">
+      <div class="qde" lang="de">5. Wie schwer ist das Paket?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zwei Kilo.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Ein Kilo.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zehn Kilo.</button>
+      <div class="fb" role="status"></div>
+    </div>
+    <div class="q" id="q6" data-c="1" data-prompt="الباكو بيكلف كام؟" data-meaning="عشرين يورو.">
+      <div class="qde" lang="de">6. Wie viel kostet das Paket?</div>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zwölf Euro.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zwanzig Euro.</button>
+        <button type="button" class="opt" lang="de" onclick="pick(this)">Zwei Euro.</button>
+      <div class="fb" role="status"></div>
+    </div>
+  <h3 class="section-title" id="words">راجع الكلمات</h3>
+  <p>اضغط على الكلمة عشان تسمع نطقها بالألماني وتشوف معناها بالعربي.</p>
+  <audio id="word-audio" preload="none"></audio>
+  <p id="audio-status" role="status" hidden></p>
+  <div class="vocab">
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/38527b775332ddd60b9734dd.mp3"><bdi lang="de">das Paket</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الباكو / الطرد <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/8182abb0ae47d37a7e884e97.mp3"><bdi lang="de">schicken</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يبعت <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/4be0045207a10f4b4c6b48ea.mp3"><bdi lang="de">das Geschenk</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الهدية <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/52ccf2d2ec7de050f346281b.mp3"><bdi lang="de">der Freund</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الصاحب <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/6c11f3558242e91c338c67cf.mp3"><bdi lang="de">die Post</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">مكتب البريد <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/9232554d5cfaf1e5c488ab01.mp3"><bdi lang="de">der Schalter</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الشباك <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/a25be9f1b57f44d497a10ffa.mp3"><bdi lang="de">die Tasse</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الفنجان / المج <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/030304ec5c89083d46a395e3.mp3"><bdi lang="de">wiegen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يوزن <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/972f0e98f9288d6165e4b1d0.mp3"><bdi lang="de">das Kilo</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الكيلو <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/5f2e0e2db11a221067a40bfa.mp3"><bdi lang="de">die Adresse</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">العنوان <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/298c54c6a06433b7276f3b4c.mp3"><bdi lang="de">schreiben</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يكتب <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/ac13020b0705ca356e176ca5.mp3"><bdi lang="de">kosten</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يكلف <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/d2cdaa1b90f9b47d2674ee00.mp3"><bdi lang="de">bezahlen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يدفع <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/efe297640b5b17ce66392432.mp3"><bdi lang="de">der Schein</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الإيصال <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/e53dc4446ee0dd8b073cce93.mp3"><bdi lang="de">die Woche</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الأسبوع <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/5d8f58da10988ebb56b85882.mp3"><bdi lang="de">ankommen</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">يوصل <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+      <details class="word"><summary onclick="hearWord(this)" data-audio="../audio/754a8d8dbb472c67b189c07b.mp3"><bdi lang="de">die Frau</bdi> <span aria-hidden="true">🔊</span></summary><div class="ar">الست <button type="button" class="replay" onclick="hearWord(this.closest('details').querySelector('summary'))">اسمع تاني</button></div></details>
+  </div>
+
+<a class="pdf-link" href="../pdfs/%D9%82%D8%B5%D8%A9%20%D9%81%D9%8A%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF.pdf" download>تحميل القصة PDF</a>
+
+  <footer>قصص قصيرة بمستوى A1 | كل يوم قصة جديدة</footer>
+</div>
+<script>
+function hearWord(control){
+  const player = document.getElementById('word-audio');
+  const status = document.getElementById('audio-status');
+  status.hidden = true;
+  player.pause();
+  player.src = control.dataset.audio;
+  player.play().catch(error => {
+    if (error.name === 'AbortError') return;
+    status.hidden = false;
+    status.textContent = 'الصوت ما اشتغلش. جرّب تضغط على الكلمة تاني.';
+  });
+}
+function pick(btn){
+  var box = btn.closest('.q');
+  if(box.dataset.done) return;
+  box.dataset.done = '1';
+  var correct = Number(box.dataset.c);
+  var btns = Array.from(box.querySelectorAll('.opt'));
+  var right = btn === btns[correct];
+  btns[correct].classList.add('correct');
+  if (!right) btn.classList.add('wrong');
+  var fb = box.querySelector('.fb');
+  fb.className = right ? 'fb ok' : 'fb no';
+  if (right) {
+    fb.textContent = 'إجابة صحيحة ✓';
+  } else {
+    var answer = document.createElement('bdi');
+    answer.lang = 'de';
+    answer.textContent = btns[correct].textContent;
+    fb.append('الإجابة الصحيحة: ', answer, '. معنى الإجابة: ' + box.dataset.meaning + '. معنى السؤال: ' + box.dataset.prompt);
+  }
+
+}
+</script>
+</body>
+</html>

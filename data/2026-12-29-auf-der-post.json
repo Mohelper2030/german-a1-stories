@@ -1,0 +1,153 @@
+{
+  "slug": "auf-der-post",
+  "title_de": "Auf der Post",
+  "title_ar": "قصة في مكتب البريد",
+  "date": "2026-12-29",
+  "level": "A1",
+  "pdf": "pdfs/قصة في مكتب البريد.pdf",
+  "paragraphs": [
+    "Amir möchte ein Paket nach Deutschland schicken. In dem Paket ist ein Geschenk für seinen Freund Jonas.",
+    "Er geht zur Post. Am Schalter fragt die Frau: „Was ist in dem Paket?“",
+    "Amir sagt: „Ein Buch und eine Tasse.“ Die Frau wiegt das Paket. Es wiegt zwei Kilo.",
+    "Amir schreibt die Adresse auf. Die Frau sagt: „Das kostet zwanzig Euro.“ Amir bezahlt und bekommt einen Schein.",
+    "Nach zwei Wochen ruft Jonas an: „Danke, das Paket ist da! Die Tasse ist sehr schön.“"
+  ],
+  "vocab": [
+    [
+      "das Paket",
+      "الباكو / الطرد"
+    ],
+    [
+      "schicken",
+      "يبعت"
+    ],
+    [
+      "das Geschenk",
+      "الهدية"
+    ],
+    [
+      "der Freund",
+      "الصاحب"
+    ],
+    [
+      "die Post",
+      "مكتب البريد"
+    ],
+    [
+      "der Schalter",
+      "الشباك"
+    ],
+    [
+      "die Tasse",
+      "الفنجان / المج"
+    ],
+    [
+      "wiegen",
+      "يوزن"
+    ],
+    [
+      "das Kilo",
+      "الكيلو"
+    ],
+    [
+      "die Adresse",
+      "العنوان"
+    ],
+    [
+      "schreiben",
+      "يكتب"
+    ],
+    [
+      "kosten",
+      "يكلف"
+    ],
+    [
+      "bezahlen",
+      "يدفع"
+    ],
+    [
+      "der Schein",
+      "الإيصال"
+    ],
+    [
+      "die Woche",
+      "الأسبوع"
+    ],
+    [
+      "ankommen",
+      "يوصل"
+    ],
+    [
+      "die Frau",
+      "الست"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Was möchte Amir schicken?",
+      "ar": "عمير عايز يبعت إيه؟",
+      "options": [
+        "Einen Brief.",
+        "Ein Fahrrad.",
+        "Ein Paket."
+      ],
+      "correct": 2,
+      "meaning_ar": "باكو."
+    },
+    {
+      "q": "Wohin schickt Amir das Paket?",
+      "ar": "عمير بيبعت الباكو فين؟",
+      "options": [
+        "Nach Deutschland.",
+        "Nach Ägypten.",
+        "Nach Italien."
+      ],
+      "correct": 0,
+      "meaning_ar": "لألمانيا."
+    },
+    {
+      "q": "Für wen ist das Geschenk?",
+      "ar": "الهدية لمين؟",
+      "options": [
+        "Für seine Mutter.",
+        "Für seinen Freund Jonas.",
+        "Für die Frau auf der Post."
+      ],
+      "correct": 1,
+      "meaning_ar": "لصاحبه يونس."
+    },
+    {
+      "q": "Was ist in dem Paket?",
+      "ar": "إيه اللي في الباكو؟",
+      "options": [
+        "Kleidung.",
+        "Ein Handy.",
+        "Ein Buch und eine Tasse."
+      ],
+      "correct": 2,
+      "meaning_ar": "كتاب ومج."
+    },
+    {
+      "q": "Wie schwer ist das Paket?",
+      "ar": "الباكو وزنه قد إيه؟",
+      "options": [
+        "Zwei Kilo.",
+        "Ein Kilo.",
+        "Zehn Kilo."
+      ],
+      "correct": 0,
+      "meaning_ar": "اتنين كيلو."
+    },
+    {
+      "q": "Wie viel kostet das Paket?",
+      "ar": "الباكو بيكلف كام؟",
+      "options": [
+        "Zwölf Euro.",
+        "Zwanzig Euro.",
+        "Zwei Euro."
+      ],
+      "correct": 1,
+      "meaning_ar": "عشرين يورو."
+    }
+  ]
+}
