@@ -1,0 +1,153 @@
+{
+  "slug": "in-der-bibliothek",
+  "title_de": "In der Bibliothek",
+  "title_ar": "قصة في المكتبة",
+  "date": "2026-12-30",
+  "level": "A1",
+  "pdf": "pdfs/قصة في المكتبة.pdf",
+  "paragraphs": [
+    "Nina geht am Dienstag in die Bibliothek. Sie sucht ein Buch für ihren Deutschkurs.",
+    "Die Bibliothek ist groß und ruhig. Viele Studenten lesen und schreiben an den Tischen.",
+    "Nina findet ein Buch über Berlin. Sie liest die erste Seite und lächelt.",
+    "Sie zeigt ihre Karte an der Maschine. Die Frau am Schalter sagt: „Drei Wochen, bitte.“",
+    "Zu Hause liest Nina jeden Abend zehn Seiten. Nach drei Wochen bringt sie das Buch zurück und sagt: „Das war super! Ich möchte noch eins.“"
+  ],
+  "vocab": [
+    [
+      "die Bibliothek",
+      "المكتبة"
+    ],
+    [
+      "suchen",
+      "يبحث عن"
+    ],
+    [
+      "der Deutschkurs",
+      "كورس الألماني"
+    ],
+    [
+      "groß",
+      "كبير"
+    ],
+    [
+      "ruhig",
+      "هادي"
+    ],
+    [
+      "der Student",
+      "الطالب"
+    ],
+    [
+      "lesen",
+      "يقرأ"
+    ],
+    [
+      "finden",
+      "يلاقي"
+    ],
+    [
+      "die Seite",
+      "الصفحة"
+    ],
+    [
+      "lächeln",
+      "يبتسم"
+    ],
+    [
+      "die Karte",
+      "الكارت"
+    ],
+    [
+      "die Maschine",
+      "الماكينة"
+    ],
+    [
+      "der Schalter",
+      "الشباك"
+    ],
+    [
+      "die Woche",
+      "الأسبوع"
+    ],
+    [
+      "zurückgeben",
+      "يرجّع"
+    ],
+    [
+      "der Abend",
+      "بالليل"
+    ],
+    [
+      "der Dienstag",
+      "يوم التلات"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wohin geht Nina am Dienstag?",
+      "ar": "نينا رايحة فين يوم التلات؟",
+      "options": [
+        "In den Supermarkt.",
+        "Ins Kino.",
+        "In die Bibliothek."
+      ],
+      "correct": 2,
+      "meaning_ar": "المكتبة."
+    },
+    {
+      "q": "Was sucht Nina?",
+      "ar": "نينا بتدور على إيه؟",
+      "options": [
+        "Ein Buch für ihren Deutschkurs.",
+        "Einen Film.",
+        "Ein Kleid."
+      ],
+      "correct": 0,
+      "meaning_ar": "كتاب لكورس الألماني."
+    },
+    {
+      "q": "Wie ist die Bibliothek?",
+      "ar": "المكتبة عاملة إزاي؟",
+      "options": [
+        "Laut und voll.",
+        "Groß und ruhig.",
+        "Klein und alt."
+      ],
+      "correct": 1,
+      "meaning_ar": "كبيرة وهادية."
+    },
+    {
+      "q": "Über welche Stadt ist das Buch?",
+      "ar": "الكتاب عن مدينة إيه؟",
+      "options": [
+        "Über Kairo.",
+        "Über Wien.",
+        "Über Berlin."
+      ],
+      "correct": 2,
+      "meaning_ar": "عن برلين."
+    },
+    {
+      "q": "Wie lange kann Nina das Buch behalten?",
+      "ar": "نينا تقدر تاخد الكتاب قد إيه؟",
+      "options": [
+        "Drei Wochen.",
+        "Drei Tage.",
+        "Drei Monate."
+      ],
+      "correct": 0,
+      "meaning_ar": "تلات أسابيع."
+    },
+    {
+      "q": "Wie viel liest Nina jeden Abend?",
+      "ar": "نينا بتقرأ كل ليلة قد إيه؟",
+      "options": [
+        "Ein Buch.",
+        "Zehn Seiten.",
+        "Nichts."
+      ],
+      "correct": 1,
+      "meaning_ar": "عشر صفحات."
+    }
+  ]
+}
