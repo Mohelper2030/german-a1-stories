@@ -1,0 +1,150 @@
+{
+  "slug": "silvester-zu-hause",
+  "title_de": "Silvester zu Hause",
+  "title_ar": "قصة ليلة رأس السنة",
+  "date": "2026-12-31",
+  "level": "A1",
+  "pdf": "pdfs/قصة ليلة رأس السنة.pdf",
+  "paragraphs": [
+    "Heute ist der 31. Dezember. Am Abend feiern Mia und ihre Familie Silvester zu Hause.",
+    "Sie kochen zusammen und decken den Tisch. Es gibt Suppe, Fisch und einen Kuchen.",
+    "Um zehn Uhr kommen die Nachbarn. Die Kinder spielen im Zimmer und die Erwachsenen sprechen in der Küche.",
+    "Um zwölf Uhr gehen alle auf den Balkon. Sie sehen das Feuerwerk über der Stadt und sagen: „Frohes neues Jahr!“",
+    "Mia ist müde, aber glücklich. Sie sagt: „Dieses Jahr wird gut!“"
+  ],
+  "vocab": [
+    [
+      "der Dezember",
+      "شهر ديسمبر"
+    ],
+    [
+      "feiern",
+      "يحتفل"
+    ],
+    [
+      "der Silvesterabend",
+      "ليلة رأس السنة"
+    ],
+    [
+      "zusammen",
+      "مع بعض"
+    ],
+    [
+      "decken",
+      "يفرش / يجهز"
+    ],
+    [
+      "der Tisch",
+      "الترابيزة"
+    ],
+    [
+      "die Suppe",
+      "الشوربة"
+    ],
+    [
+      "der Fisch",
+      "السمك"
+    ],
+    [
+      "der Kuchen",
+      "الكيك"
+    ],
+    [
+      "der Nachbar",
+      "الجار"
+    ],
+    [
+      "das Zimmer",
+      "الأوضة"
+    ],
+    [
+      "der Erwachsene",
+      "الكبير"
+    ],
+    [
+      "die Küche",
+      "المطبخ"
+    ],
+    [
+      "der Balkon",
+      "البلكونة"
+    ],
+    [
+      "das Feuerwerk",
+      "الألعاب النارية"
+    ],
+    [
+      "die Stadt",
+      "المدينة"
+    ],
+    [
+      "das Jahr",
+      "السنة"
+    ],
+    [
+      "müde",
+      "متعب"
+    ],
+    [
+      "glücklich",
+      "مبسوط"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wann feiern Mia und ihre Familie Silvester?",
+      "ar": "ميا وعيلتها بيحتفلوا برأس السنة إمتى؟",
+      "options": [
+        "Am 24. Dezember.",
+        "Am 31. Dezember.",
+        "Am 1. Januar."
+      ],
+      "correct": 1,
+      "meaning_ar": "يوم ٣١ ديسمبر."
+    },
+    {
+      "q": "Wo feiern sie?",
+      "ar": "بيحتفلوا فين؟",
+      "options": [
+        "Zu Hause.",
+        "In einem Restaurant.",
+        "Bei den Nachbarn."
+      ],
+      "correct": 0,
+      "meaning_ar": "في البيت."
+    },
+    {
+      "q": "Was gibt es zu essen?",
+      "ar": "في أكل إيه؟",
+      "options": [
+        "Pizza und Salat.",
+        "Nur Kuchen.",
+        "Suppe, Fisch und einen Kuchen."
+      ],
+      "correct": 2,
+      "meaning_ar": "شوربة وسمك وكيك."
+    },
+    {
+      "q": "Wann kommen die Nachbarn?",
+      "ar": "الجيران بييجوا إمتى؟",
+      "options": [
+        "Um zwölf Uhr.",
+        "Um zehn Uhr.",
+        "Um acht Uhr."
+      ],
+      "correct": 1,
+      "meaning_ar": "الساعة عشرة."
+    },
+    {
+      "q": "Was sehen alle auf dem Balkon?",
+      "ar": "كلهم شافوا إيه على البلكونة؟",
+      "options": [
+        "Das Feuerwerk über der Stadt.",
+        "Den Regen.",
+        "Einen Film."
+      ],
+      "correct": 0,
+      "meaning_ar": "الألعاب النارية فوق المدينة."
+    }
+  ]
+}
