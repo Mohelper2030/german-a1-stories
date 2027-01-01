@@ -1,0 +1,166 @@
+{
+  "slug": "der-erste-januar",
+  "title_de": "Der erste Januar",
+  "title_ar": "قصة أول يوم في السنة",
+  "date": "2027-01-01",
+  "level": "A1",
+  "pdf": "pdfs/قصة أول يوم في السنة.pdf",
+  "paragraphs": [
+    "Heute ist der erste Januar. Leon steht um zehn Uhr auf, weil er gestern lange gefeiert hat.",
+    "Draußen ist es kalt, aber die Sonne scheint. Er frühstückt mit seiner Familie.",
+    "Sein Vater fragt: „Was möchtest du in diesem Jahr machen?“",
+    "Leon antwortet: „Ich möchte mehr Deutsch lernen und weniger Süßigkeiten essen.“",
+    "Am Nachmittag geht er mit seinem Bruder spazieren. Sie gehen an den Fluss und sehen viele Vögel.",
+    "Am Abend schreibt Leon drei Sätze in sein Heft. Dann sagt er: „Das Jahr beginnt gut!“"
+  ],
+  "vocab": [
+    [
+      "der Januar",
+      "شهر يناير"
+    ],
+    [
+      "aufstehen",
+      "يقوم من النوم"
+    ],
+    [
+      "lange",
+      "مدة طويلة"
+    ],
+    [
+      "feiern",
+      "يحتفل"
+    ],
+    [
+      "draußen",
+      "برة"
+    ],
+    [
+      "kalt",
+      "بارد"
+    ],
+    [
+      "die Sonne",
+      "الشمس"
+    ],
+    [
+      "scheinen",
+      "تنور / تشرق"
+    ],
+    [
+      "frühstücken",
+      "يفطر"
+    ],
+    [
+      "das Jahr",
+      "السنة"
+    ],
+    [
+      "lernen",
+      "يتعلم"
+    ],
+    [
+      "weniger",
+      "أقل"
+    ],
+    [
+      "die Süßigkeiten",
+      "الحلويات"
+    ],
+    [
+      "spazieren gehen",
+      "يتمشى"
+    ],
+    [
+      "der Fluss",
+      "النهر"
+    ],
+    [
+      "der Vogel",
+      "العصفور"
+    ],
+    [
+      "der Satz",
+      "الجملة"
+    ],
+    [
+      "das Heft",
+      "الكشكول"
+    ],
+    [
+      "beginnen",
+      "يبدأ"
+    ],
+    [
+      "der Nachmittag",
+      "بعد الضهر"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Wann steht Leon auf?",
+      "ar": "ليون بيقوم من النوم إمتى؟",
+      "options": [
+        "Um sieben Uhr.",
+        "Um zehn Uhr.",
+        "Um zwölf Uhr."
+      ],
+      "correct": 1,
+      "meaning_ar": "الساعة عشرة."
+    },
+    {
+      "q": "Warum steht Leon so spät auf?",
+      "ar": "ليه ليون بيقوم متأخر؟",
+      "options": [
+        "Weil er gestern lange gefeiert hat.",
+        "Weil er krank ist.",
+        "Weil es regnet."
+      ],
+      "correct": 0,
+      "meaning_ar": "لأنه احتفل لوقت طويل امبارح."
+    },
+    {
+      "q": "Wie ist das Wetter?",
+      "ar": "الجو عامل إزاي؟",
+      "options": [
+        "Es schneit stark.",
+        "Es ist warm.",
+        "Es ist kalt, aber die Sonne scheint."
+      ],
+      "correct": 2,
+      "meaning_ar": "بارد بس الشمس بتنور."
+    },
+    {
+      "q": "Was möchte Leon in diesem Jahr machen?",
+      "ar": "ليون عايز يعمل إيه السنة دي؟",
+      "options": [
+        "Mehr Deutsch lernen.",
+        "Mehr schlafen.",
+        "Nach Berlin fahren."
+      ],
+      "correct": 0,
+      "meaning_ar": "يتعلم ألماني أكتر."
+    },
+    {
+      "q": "Wohin gehen Leon und sein Bruder?",
+      "ar": "ليون وأخوه راحوا فين؟",
+      "options": [
+        "Ins Kino.",
+        "An den Fluss.",
+        "In die Schule."
+      ],
+      "correct": 1,
+      "meaning_ar": "عند النهر."
+    },
+    {
+      "q": "Was macht Leon am Abend?",
+      "ar": "ليون بيعمل إيه بالليل؟",
+      "options": [
+        "Er sieht fern.",
+        "Er kocht.",
+        "Er schreibt drei Sätze in sein Heft."
+      ],
+      "correct": 2,
+      "meaning_ar": "بيكتب تلات جمل في الكشكول."
+    }
+  ]
+}
