@@ -1,0 +1,154 @@
+{
+  "slug": "ein-neues-handy",
+  "title_de": "Ein neues Handy",
+  "title_ar": "قصة موبايل جديد",
+  "date": "2027-01-02",
+  "level": "A1",
+  "pdf": "pdfs/قصة موبايل جديد.pdf",
+  "paragraphs": [
+    "Leas Handy ist alt und kaputt. Der Bildschirm hat einen Riss.",
+    "Am Samstag geht sie in einen Laden in der Stadt. Der Verkäufer zeigt ihr drei Handys.",
+    "Das erste ist sehr teuer und das zweite ist zu klein. Das dritte ist gut und kostet zweihundert Euro.",
+    "Lea kauft das dritte Handy. Der Verkäufer macht ihre alte Nummer auf das neue Handy.",
+    "Zu Hause ruft Lea ihre Freundin an: „Mein neues Handy funktioniert super!“",
+    "Am Abend lädt sie den Akku und schläft ruhig."
+  ],
+  "vocab": [
+    [
+      "das Handy",
+      "الموبايل"
+    ],
+    [
+      "alt",
+      "قديم"
+    ],
+    [
+      "der Bildschirm",
+      "الشاشة"
+    ],
+    [
+      "der Riss",
+      "الشرخ"
+    ],
+    [
+      "der Laden",
+      "المحل"
+    ],
+    [
+      "der Verkäufer",
+      "البياع"
+    ],
+    [
+      "zeigen",
+      "يورّي"
+    ],
+    [
+      "teuer",
+      "غالي"
+    ],
+    [
+      "klein",
+      "صغير"
+    ],
+    [
+      "kosten",
+      "يكلف"
+    ],
+    [
+      "kaufen",
+      "يشتري"
+    ],
+    [
+      "die Nummer",
+      "الرقم"
+    ],
+    [
+      "funktionieren",
+      "يشتغل"
+    ],
+    [
+      "der Akku",
+      "البطارية"
+    ],
+    [
+      "laden",
+      "يشحن"
+    ],
+    [
+      "ruhig",
+      "هادي"
+    ],
+    [
+      "der Samstag",
+      "يوم السبت"
+    ]
+  ],
+  "questions": [
+    {
+      "q": "Was ist mit Leas Handy?",
+      "ar": "إيه حكاية موبايل ليا؟",
+      "options": [
+        "Es ist neu.",
+        "Es ist alt und kaputt.",
+        "Es ist im Laden."
+      ],
+      "correct": 1,
+      "meaning_ar": "قديم وبايظ."
+    },
+    {
+      "q": "Was hat der Bildschirm?",
+      "ar": "الشاشة فيها إيه؟",
+      "options": [
+        "Einen Riss.",
+        "Ein Bild.",
+        "Nichts."
+      ],
+      "correct": 0,
+      "meaning_ar": "شرخ."
+    },
+    {
+      "q": "Wohin geht Lea am Samstag?",
+      "ar": "ليا راحت فين يوم السبت؟",
+      "options": [
+        "In die Schule.",
+        "In einen Laden in der Stadt.",
+        "Zum Arzt."
+      ],
+      "correct": 1,
+      "meaning_ar": "محل في المدينة."
+    },
+    {
+      "q": "Wie viele Handys zeigt der Verkäufer?",
+      "ar": "البياع ورّاها كام موبايل؟",
+      "options": [
+        "Zwei Handys.",
+        "Fünf Handys.",
+        "Drei Handys."
+      ],
+      "correct": 2,
+      "meaning_ar": "تلات موبايلات."
+    },
+    {
+      "q": "Wie viel kostet das dritte Handy?",
+      "ar": "الموبايل التالت بيكلف كام؟",
+      "options": [
+        "Zweihundert Euro.",
+        "Zwanzig Euro.",
+        "Zweitausend Euro."
+      ],
+      "correct": 0,
+      "meaning_ar": "ميتين يورو."
+    },
+    {
+      "q": "Was macht Lea am Abend?",
+      "ar": "ليا بتعمل إيه بالليل؟",
+      "options": [
+        "Sie geht spazieren.",
+        "Sie lädt den Akku.",
+        "Sie kauft noch ein Handy."
+      ],
+      "correct": 1,
+      "meaning_ar": "بتشحن البطارية."
+    }
+  ]
+}
